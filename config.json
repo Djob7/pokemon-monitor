@@ -9,7 +9,7 @@
     "booster individuel"
   ],
   "max_state_items": 200,
-  "notes": "Seuils synchronisés avec ~/workspace/resell-pokemon-watch/prix-max-achat.md (08-09/12/2026). ETB 30e max 80 € et UPC 30e max 270 € fixés par Youssef. Max TCG (One Piece / Riftbound / Lorcana) = PROVISOIRES du 09/12/2026, déduits des prix Cardmarket / boutiques UE cités dans les notes (jamais inventés), à ajuster par Youssef. Produit inconnu (aucune règle) = pas d'alerte, juste loggé. Les boosters individuels sont exclus (toutes langues). Revente estimée : uniquement des références réelles ; sinon 'à vérifier', jamais inventée. Priorités Youssef : Pokémon 30th Anniversary (tous produits, FR/ES/EN/JP), Prismatic Evolutions (idem), tout TCG scellé (One Piece, Riftbound, Lorcana…) avec profit à la revente.",
+  "notes": "Seuils synchronisés avec ~/workspace/resell-pokemon-watch/prix-max-achat.md (08-10/12/2026). ETB 30e max 80 € et UPC 30e max 300 € (relevé de 270 € le 10/12) fixés par Youssef. Max TCG (One Piece / Riftbound / Lorcana) = PROVISOIRES du 09/12/2026, déduits des prix Cardmarket / boutiques UE cités dans les notes (jamais inventés), à ajuster par Youssef. Produit inconnu (aucune règle) = pas d'alerte, juste loggé. Les boosters individuels sont exclus (toutes langues). Revente estimée : uniquement des références réelles ; sinon 'à vérifier', jamais inventée. Priorités Youssef : Pokémon 30th Anniversary (tous produits, FR/ES/EN/JP), Prismatic Evolutions (idem), tout TCG scellé (One Piece, Riftbound, Lorcana…) avec profit à la revente.",
   "poll_interval_seconds": 60,
   "request_timeout_seconds": 15,
   "resale_refs": [
@@ -171,8 +171,8 @@
         "30",
         "celebrac"
       ],
-      "note": "cote 315 € (05/12)",
-      "resale_eur": 315
+      "note": "Cardmarket dès 370 € (Journée) / 470 € (Soirée), offres FR les moins chères (01/12)",
+      "resale_eur": 370
     },
     {
       "all": [
@@ -182,8 +182,8 @@
         "30",
         "celebrac"
       ],
-      "note": "cote 315 € (05/12)",
-      "resale_eur": 315
+      "note": "Cardmarket dès 370 € (Journée) / 470 € (Soirée), offres FR les moins chères (01/12)",
+      "resale_eur": 370
     },
     {
       "all": [
@@ -668,7 +668,7 @@
         "celebrac"
       ],
       "label": "UPC 30e Anniversaire",
-      "max": 270
+      "max": 300
     },
     {
       "all": [
@@ -679,21 +679,21 @@
         "celebrac"
       ],
       "label": "UPC 30e Anniversaire",
-      "max": 270
+      "max": 300
     },
     {
       "all": [
         "upc"
       ],
       "label": "UPC générique",
-      "max": 280
+      "max": 300
     },
     {
       "all": [
         "ultra premium"
       ],
       "label": "UPC générique",
-      "max": 280
+      "max": 300
     },
     {
       "all": [
@@ -1226,7 +1226,7 @@
         "30 anniversaire",
         "celebration 30"
       ],
-      "note": "Tous les produits, toutes les langues. Seuils fixés par Youssef : ETB max 80 €, UPC max 270 €."
+      "note": "Tous les produits, toutes les langues. Seuils fixés par Youssef : ETB max 80 €, UPC max 300 €."
     },
     {
       "id": "prismatic",
