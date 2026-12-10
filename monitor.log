@@ -1,0 +1,18 @@
+2026-12-10T01:14:39+00:00 [INFO] Premier lancement : amorçage silencieux de l'état (aucune alerte envoyée).
+2026-12-10T01:14:39+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique AllInTCG : 137 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique CardZone : 533 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique TCG Level : 147 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique TopRocketShop : 190 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique FactoryCardsTCG : 277 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique TheBoosterBox : 401 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique SunnyStore : 572 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Otakuya : 441 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Cartadia : 90 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Kadoplay : 369 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Darizard9 : 221 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Pokemillon : 720 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Tier Kards : 459 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Dittomatica : 95 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique True Trainer : 103 variantes enregistrées (sans alerte).
+2026-12-10T01:14:40+00:00 [INFO] Amorçage terminé : {'rss': {'vus': 26, 'nouveaux': 26}, 'shopify': {'variantes_vues': 4755, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
