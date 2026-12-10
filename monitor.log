@@ -16,3 +16,16 @@
 2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique Dittomatica : 95 variantes enregistrées (sans alerte).
 2026-12-10T01:14:40+00:00 [INFO] Amorçage boutique True Trainer : 103 variantes enregistrées (sans alerte).
 2026-12-10T01:14:40+00:00 [INFO] Amorçage terminé : {'rss': {'vus': 26, 'nouveaux': 26}, 'shopify': {'variantes_vues': 4755, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
+2026-12-10T15:27:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Holly Box Pokémon Eevee’s Evolution Blind Box | Chino @ TCG Level 10.90 €
+2026-12-10T15:27:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : PARTICIPACIÓN APERTURA EN DIRECTO Topps UCC Merlin 2025-26 - Hobby Box @ Darizard9 29.99 €
+2026-12-10T15:27:22+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : KartuTickets Dorado PACK ETB Pokemon Center Phantasmal Flames + Caja Gardevoir + Evee 30 @ La Casa de Kartus 5.00 €
+2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Pokemon TCG: 30 Aniversario – Colección Premium Ditto Español @ CardCrack 79.95 €
+2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (270 €), ignoré — Celebración 30 Aniversario Ultra-Premium Collection @ ShinyHit 349.99 €
+2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (100 €), ignoré — Super premium Evoluciones Prismáticas - Cartas Pokémon - 2025 @ Graciano Cards 199.90 €
+2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP-17 Booster Box – One Piece Card Game @ Manavortex 174.90 €
+2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — One Piece Card Game – The Dominance of God – OP18 CASE (12 Box) @ Montalfan 1399.99 €
+2026-12-10T15:27:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Illustration Box Vol. 10 [IB-10] @ El Duelista 29.95 €
+2026-12-10T15:27:22+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece TCG OP-17 Booster Box The World's Strongest Warriors Japonés @ Pinkork 89.90 €
+2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Starter Deck ST-38 Baroque Works @ Frikinexo 19.95 €
+2026-12-10T15:27:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game - Illustration Box vol.9 (IB09) @ La Escotilla 34.99 €
+2026-12-10T15:27:22+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4755, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 21, 'nouveaux': 21}}
