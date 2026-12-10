@@ -1,0 +1,1301 @@
+{
+  "chf_to_eur_rate": 1.07,
+  "exclude_patterns": [
+    "sobre ",
+    "sobre individual",
+    "booster pack",
+    "sleeved booster",
+    "single booster",
+    "booster individuel"
+  ],
+  "max_state_items": 200,
+  "notes": "Seuils synchronisés avec ~/workspace/resell-pokemon-watch/prix-max-achat.md (08-09/12/2026). ETB 30e max 80 € et UPC 30e max 270 € fixés par Youssef. Max TCG (One Piece / Riftbound / Lorcana) = PROVISOIRES du 09/12/2026, déduits des prix Cardmarket / boutiques UE cités dans les notes (jamais inventés), à ajuster par Youssef. Produit inconnu (aucune règle) = pas d'alerte, juste loggé. Les boosters individuels sont exclus (toutes langues). Revente estimée : uniquement des références réelles ; sinon 'à vérifier', jamais inventée. Priorités Youssef : Pokémon 30th Anniversary (tous produits, FR/ES/EN/JP), Prismatic Evolutions (idem), tout TCG scellé (One Piece, Riftbound, Lorcana…) avec profit à la revente.",
+  "poll_interval_seconds": 60,
+  "request_timeout_seconds": 15,
+  "resale_refs": [
+    {
+      "all": [
+        "151",
+        "etb"
+      ],
+      "note": "cote 384 € (02/12)",
+      "resale_eur": 384
+    },
+    {
+      "all": [
+        "151",
+        "elite trainer"
+      ],
+      "note": "cote 384 € (02/12)",
+      "resale_eur": 384
+    },
+    {
+      "all": [
+        "prismat",
+        "etb"
+      ],
+      "note": "cote 136,13 € (07/12)",
+      "resale_eur": 136
+    },
+    {
+      "all": [
+        "prismat",
+        "elite trainer"
+      ],
+      "note": "cote 136,13 € (07/12)",
+      "resale_eur": 136
+    },
+    {
+      "all": [
+        "evolution celeste",
+        "etb"
+      ],
+      "note": "cote 454 € (02/12)",
+      "resale_eur": 454
+    },
+    {
+      "all": [
+        "delta",
+        "display"
+      ],
+      "note": "cote 180 € (05/12)",
+      "resale_eur": 180
+    },
+    {
+      "all": [
+        "delta",
+        "booster box"
+      ],
+      "note": "cote 180 € (05/12)",
+      "resale_eur": 180
+    },
+    {
+      "all": [
+        "delta",
+        "etb"
+      ],
+      "note": "cote 63 €",
+      "resale_eur": 63
+    },
+    {
+      "all": [
+        "30",
+        "etb"
+      ],
+      "lang": "Espagnol",
+      "note": "cote ES 84,95 €",
+      "resale_eur": 85
+    },
+    {
+      "all": [
+        "30",
+        "etb"
+      ],
+      "lang": "Anglais",
+      "note": "cote EN 139,90 €",
+      "resale_eur": 140
+    },
+    {
+      "all": [
+        "30",
+        "etb"
+      ],
+      "lang": "Français",
+      "note": "cote FR 106 €",
+      "resale_eur": 106
+    },
+    {
+      "all": [
+        "30",
+        "etb"
+      ],
+      "note": "cote ~85 € (ES)",
+      "resale_eur": 85
+    },
+    {
+      "all": [
+        "30",
+        "elite trainer"
+      ],
+      "lang": "Espagnol",
+      "note": "cote ES 84,95 €",
+      "resale_eur": 85
+    },
+    {
+      "all": [
+        "30",
+        "elite trainer"
+      ],
+      "lang": "Anglais",
+      "note": "cote EN 139,90 €",
+      "resale_eur": 140
+    },
+    {
+      "all": [
+        "30",
+        "elite trainer"
+      ],
+      "lang": "Français",
+      "note": "cote FR 106 €",
+      "resale_eur": 106
+    },
+    {
+      "all": [
+        "30",
+        "elite trainer"
+      ],
+      "note": "cote ~85 € (ES)",
+      "resale_eur": 85
+    },
+    {
+      "all": [
+        "delta",
+        "elite trainer"
+      ],
+      "note": "cote 63 €",
+      "resale_eur": 63
+    },
+    {
+      "all": [
+        "mega",
+        "elite trainer"
+      ],
+      "note": "cote 96 € (02/12)",
+      "resale_eur": 96
+    },
+    {
+      "all": [
+        "upc"
+      ],
+      "any": [
+        "30",
+        "celebrac"
+      ],
+      "note": "cote 315 € (05/12)",
+      "resale_eur": 315
+    },
+    {
+      "all": [
+        "ultra premium"
+      ],
+      "any": [
+        "30",
+        "celebrac"
+      ],
+      "note": "cote 315 € (05/12)",
+      "resale_eur": 315
+    },
+    {
+      "all": [
+        "storm emeralda"
+      ],
+      "note": "Cardmarket ~57 € (07/12)",
+      "resale_eur": 57
+    },
+    {
+      "all": [
+        "chaos rising",
+        "booster bundle"
+      ],
+      "note": "Cardmarket 35,59 € (24/11)",
+      "resale_eur": 36
+    },
+    {
+      "all": [
+        "special box"
+      ],
+      "note": "revente ~130 € (TCGplayer 138,91 $ le 04/12, eBay 100–160 $)",
+      "resale_eur": 130
+    },
+    {
+      "all": [
+        "pokemon center"
+      ],
+      "note": "revente ~130 €",
+      "resale_eur": 130
+    },
+    {
+      "all": [
+        "30",
+        "booster box"
+      ],
+      "any": [
+        "jp",
+        "jap"
+      ],
+      "note": "eBay ~140 € (médiane ~151 $, nov. 2026)",
+      "resale_eur": 140
+    },
+    {
+      "all": [
+        "30",
+        "booster box"
+      ],
+      "any": [
+        "kr",
+        "coreano"
+      ],
+      "note": "cote 79,90 €",
+      "resale_eur": 80
+    },
+    {
+      "all": [
+        "30",
+        "booster box"
+      ],
+      "note": "cote ~90 €",
+      "resale_eur": 90
+    },
+    {
+      "all": [
+        "30",
+        "booster bundle"
+      ],
+      "lang": "Espagnol",
+      "note": "cote ES 49,90 €",
+      "resale_eur": 50
+    },
+    {
+      "all": [
+        "30",
+        "booster bundle"
+      ],
+      "lang": "Anglais",
+      "note": "cote EN 65 €",
+      "resale_eur": 65
+    },
+    {
+      "all": [
+        "30",
+        "booster bundle"
+      ],
+      "note": "cote ~50 € (ES)",
+      "resale_eur": 50
+    },
+    {
+      "all": [
+        "grafaiai"
+      ],
+      "note": "Cardmarket 29,55 € (09/12)",
+      "resale_eur": 30
+    },
+    {
+      "all": [
+        "30",
+        "pegatinas"
+      ],
+      "note": "cote 29,90 €",
+      "resale_eur": 30
+    },
+    {
+      "all": [
+        "30",
+        "blister"
+      ],
+      "note": "cote 24,90 €",
+      "resale_eur": 25
+    },
+    {
+      "all": [
+        "30",
+        "caja de coleccion"
+      ],
+      "note": "cote 39,99 €",
+      "resale_eur": 40
+    },
+    {
+      "all": [
+        "mega",
+        "etb"
+      ],
+      "note": "cote 96 € (02/12)",
+      "resale_eur": 96
+    },
+    {
+      "all": [
+        "flammes fantasmagoriques",
+        "display"
+      ],
+      "note": "cote 285 € (20/11)",
+      "resale_eur": 285
+    },
+    {
+      "all": [
+        "fuegos fantasmales",
+        "display"
+      ],
+      "note": "cote 285 €",
+      "resale_eur": 285
+    },
+    {
+      "all": [
+        "op 19",
+        "booster box"
+      ],
+      "resale_eur": 196,
+      "note": "Cardmarket 196,12 € (08/12)"
+    },
+    {
+      "all": [
+        "op19",
+        "booster box"
+      ],
+      "resale_eur": 196,
+      "note": "Cardmarket 196,12 € (08/12)"
+    },
+    {
+      "all": [
+        "op 18",
+        "booster box"
+      ],
+      "resale_eur": 125,
+      "note": "Cardmarket 125 € (07/12)"
+    },
+    {
+      "all": [
+        "op18",
+        "booster box"
+      ],
+      "resale_eur": 125,
+      "note": "Cardmarket 125 € (07/12)"
+    },
+    {
+      "all": [
+        "legacy of the master",
+        "booster box"
+      ],
+      "resale_eur": 204,
+      "note": "Cardmarket 204,48 € (08/12)"
+    },
+    {
+      "all": [
+        "eb 05",
+        "booster box"
+      ],
+      "resale_eur": 166,
+      "note": "Cardmarket 165,59 € (08/12)"
+    },
+    {
+      "all": [
+        "eb 03",
+        "booster box"
+      ],
+      "resale_eur": 91,
+      "note": "Cardmarket 91,44 € (08/12)"
+    },
+    {
+      "all": [
+        "op 08",
+        "booster box"
+      ],
+      "resale_eur": 167,
+      "note": "Cardmarket 167 € (05/12)"
+    },
+    {
+      "all": [
+        "op08",
+        "booster box"
+      ],
+      "resale_eur": 167,
+      "note": "Cardmarket 167 € (05/12)"
+    },
+    {
+      "all": [
+        "one piece"
+      ],
+      "any": [
+        "booster box",
+        "display"
+      ],
+      "resale_eur": 125,
+      "note": "Cardmarket ~125 € (OP-18, set actuel, 07/12)"
+    },
+    {
+      "all": [
+        "riftbound",
+        "legacy",
+        "display"
+      ],
+      "resale_eur": 127,
+      "note": "TCGplayer ~144-147 $ ≈ 127 € (08/12)"
+    },
+    {
+      "all": [
+        "riftbound",
+        "radiance",
+        "display"
+      ],
+      "resale_eur": 90,
+      "note": "Cardmarket ~97 $ ≈ 90 € (09/12)"
+    },
+    {
+      "all": [
+        "riftbound",
+        "vendetta",
+        "display"
+      ],
+      "resale_eur": 112,
+      "note": "Cardmarket ~121 $ ≈ 112 € (09/12)"
+    },
+    {
+      "all": [
+        "riftbound",
+        "display"
+      ],
+      "resale_eur": 120,
+      "note": "Riot 127,99 €, shops UE 110–140 €, Cardmarket ~90–112 € selon set (09/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "fabled",
+        "booster box"
+      ],
+      "resale_eur": 555,
+      "note": "Cardmarket 554,53 € (07/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "winterspell",
+        "booster box"
+      ],
+      "resale_eur": 152,
+      "note": "Cardmarket 151,67 € (02/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "attack of the vine",
+        "booster box"
+      ],
+      "resale_eur": 123,
+      "note": "Cardmarket 123,06 € (08/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "hyperia city",
+        "booster box"
+      ],
+      "resale_eur": 111,
+      "note": "Cardmarket 111,03 € (02/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "wilds unknown",
+        "booster box"
+      ],
+      "resale_eur": 124,
+      "note": "Cardmarket 124,08 € (02/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "shimmering skies",
+        "booster box"
+      ],
+      "resale_eur": 98,
+      "note": "Cardmarket 97,51 € (01/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "inklands",
+        "booster box"
+      ],
+      "resale_eur": 86,
+      "note": "Cardmarket 85,94 € (02/12)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "trove"
+      ],
+      "resale_eur": 55,
+      "note": "Cardmarket ~54,96 € (27/10)"
+    },
+    {
+      "all": [
+        "lorcana",
+        "booster box"
+      ],
+      "resale_eur": 120,
+      "note": "Cardmarket €86–152 selon set (02-08/12)"
+    }
+  ],
+  "sources": {
+    "avisostcg_rss": {
+      "enabled": true,
+      "note": "121 boutiques espagnoles, POKÉMON UNIQUEMENT (vérifié 09/12 : le site ne couvre que Pokémon, le flux /one-piece/avisos/rss.xml redirige vers l'accueil). Types acceptés : 'Ya disponible' (restock), 'Bajada de precio' (baisse de prix), 'Preventa'. 'Invitaciones abiertas' ignoré (achat sur invitation, pas direct). Vérifié en premier à chaque passe.",
+      "url": "https://avisostcg.es/avisos/rss.xml"
+    },
+    "shopify_stores": [
+      {
+        "currency": "EUR",
+        "domain": "allintcg.com",
+        "max_pages": 2,
+        "name": "AllInTCG"
+      },
+      {
+        "currency": "EUR",
+        "domain": "cardzone.es",
+        "max_pages": 2,
+        "name": "CardZone"
+      },
+      {
+        "currency": "EUR",
+        "domain": "tcglevel.com",
+        "max_pages": 2,
+        "name": "TCG Level"
+      },
+      {
+        "currency": "EUR",
+        "domain": "toprocketshop.com",
+        "max_pages": 2,
+        "name": "TopRocketShop"
+      },
+      {
+        "currency": "EUR",
+        "domain": "factorycardstcg.com",
+        "max_pages": 2,
+        "name": "FactoryCardsTCG"
+      },
+      {
+        "currency": "EUR",
+        "domain": "theboosterbox.es",
+        "max_pages": 2,
+        "name": "TheBoosterBox"
+      },
+      {
+        "currency": "EUR",
+        "domain": "sunnystore.es",
+        "max_pages": 2,
+        "name": "SunnyStore"
+      },
+      {
+        "currency": "EUR",
+        "domain": "tcg.otakuya.es",
+        "max_pages": 2,
+        "name": "Otakuya"
+      },
+      {
+        "currency": "EUR",
+        "domain": "cartadia.com",
+        "max_pages": 2,
+        "name": "Cartadia"
+      },
+      {
+        "currency": "EUR",
+        "domain": "kadoplay.com",
+        "max_pages": 2,
+        "name": "Kadoplay"
+      },
+      {
+        "currency": "EUR",
+        "domain": "darizard9.com",
+        "max_pages": 2,
+        "name": "Darizard9"
+      },
+      {
+        "currency": "EUR",
+        "domain": "pokemillon.com",
+        "max_pages": 2,
+        "name": "Pokemillon"
+      },
+      {
+        "currency": "EUR",
+        "domain": "tierkards.com",
+        "max_pages": 2,
+        "name": "Tier Kards"
+      },
+      {
+        "currency": "EUR",
+        "domain": "dittomatica.com",
+        "max_pages": 2,
+        "name": "Dittomatica"
+      },
+      {
+        "currency": "CHF",
+        "domain": "truetrainer.ch",
+        "max_pages": 2,
+        "name": "True Trainer",
+        "note": "Suisse, prix en CHF convertis en € (1 CHF ≈ 1,07 €) avant d'appliquer les seuils. twomoons.ch exclu (pas Shopify, page HTML). pokecardstore.ch exclu (domaine non confirmé, réponse vide)."
+      }
+    ],
+    "stocktcg": {
+      "enabled": true,
+      "note": "Sections 'Últimos restocks' (même structure HTML sur chaque page, même logique de parsing que le hook pokemon-stocktcg-watch.sh). Pokémon + One Piece + Riftbound. Lorcana n'a PAS de section 'Últimos restocks' sur stocktcg.es (vérifié 09/12) : couvert via Shopify uniquement. flashstore.es est WordPress/WooCommerce (pas Shopify) : couvert via le RSS AvisosTCG, pas en polling Shopify. Boutiques testées et exclues du polling Shopify le 09/12 : CardCrack (WooCommerce, /products.json 404), DRIM (403), Pokebaul (404), Geekkaos (403) — couvertes via RSS/stocktcg.",
+      "pages": [
+        {
+          "game": "Pokémon",
+          "url": "https://stocktcg.es/pokemon"
+        },
+        {
+          "game": "One Piece",
+          "url": "https://stocktcg.es/one-piece"
+        },
+        {
+          "game": "Riftbound",
+          "url": "https://stocktcg.es/riftbound"
+        }
+      ]
+    }
+  },
+  "threshold_rules": [
+    {
+      "all": [
+        "chaos rising",
+        "booster bundle"
+      ],
+      "label": "Booster Bundle Chaos Rising",
+      "max": 40
+    },
+    {
+      "all": [
+        "storm emeralda"
+      ],
+      "label": "Booster Box Storm Emeralda JP",
+      "max": 50
+    },
+    {
+      "all": [
+        "upc"
+      ],
+      "any": [
+        "30",
+        "celebrac"
+      ],
+      "label": "UPC 30e Anniversaire",
+      "max": 270
+    },
+    {
+      "all": [
+        "ultra premium"
+      ],
+      "any": [
+        "30",
+        "celebrac"
+      ],
+      "label": "UPC 30e Anniversaire",
+      "max": 270
+    },
+    {
+      "all": [
+        "upc"
+      ],
+      "label": "UPC générique",
+      "max": 280
+    },
+    {
+      "all": [
+        "ultra premium"
+      ],
+      "label": "UPC générique",
+      "max": 280
+    },
+    {
+      "all": [
+        "151"
+      ],
+      "any": [
+        "etb",
+        "elite trainer"
+      ],
+      "label": "ETB 151",
+      "max": 150
+    },
+    {
+      "all": [
+        "prismat",
+        "etb"
+      ],
+      "label": "ETB Évolutions Prismatiques",
+      "max": 90
+    },
+    {
+      "all": [
+        "prismat",
+        "elite trainer"
+      ],
+      "label": "ETB Évolutions Prismatiques",
+      "max": 90
+    },
+    {
+      "all": [
+        "evolution celeste",
+        "etb"
+      ],
+      "label": "ETB Évolution Céleste",
+      "max": 150
+    },
+    {
+      "all": [
+        "evolution celeste",
+        "elite trainer"
+      ],
+      "label": "ETB Évolution Céleste",
+      "max": 150
+    },
+    {
+      "all": [
+        "delta",
+        "display"
+      ],
+      "label": "Display Règne Delta",
+      "max": 165
+    },
+    {
+      "all": [
+        "delta",
+        "booster box"
+      ],
+      "label": "Display Règne Delta",
+      "max": 165
+    },
+    {
+      "all": [
+        "delta",
+        "etb"
+      ],
+      "label": "ETB Règne Delta",
+      "max": 60
+    },
+    {
+      "all": [
+        "delta",
+        "elite trainer"
+      ],
+      "label": "ETB Règne Delta",
+      "max": 60
+    },
+    {
+      "all": [
+        "delta",
+        "booster bundle"
+      ],
+      "label": "Booster Bundle Règne Delta",
+      "max": 60
+    },
+    {
+      "all": [
+        "30",
+        "etb"
+      ],
+      "label": "ETB 30e Anniversaire",
+      "max": 80
+    },
+    {
+      "all": [
+        "celebrac",
+        "etb"
+      ],
+      "label": "ETB 30e Anniversaire",
+      "max": 80
+    },
+    {
+      "all": [
+        "30",
+        "elite trainer"
+      ],
+      "label": "ETB 30e Anniversaire",
+      "max": 80
+    },
+    {
+      "all": [
+        "celebrac",
+        "elite trainer"
+      ],
+      "label": "ETB 30e Anniversaire",
+      "max": 80
+    },
+    {
+      "all": [
+        "30",
+        "booster box"
+      ],
+      "any": [
+        "jp",
+        "jap"
+      ],
+      "label": "Booster Box 30e JP",
+      "max": 120
+    },
+    {
+      "all": [
+        "30",
+        "booster box"
+      ],
+      "label": "Booster Box 30e",
+      "max": 90
+    },
+    {
+      "all": [
+        "celebrac",
+        "booster box"
+      ],
+      "any": [
+        "jp",
+        "jap"
+      ],
+      "label": "Booster Box 30e JP",
+      "max": 120
+    },
+    {
+      "all": [
+        "celebrac",
+        "booster box"
+      ],
+      "label": "Booster Box 30e",
+      "max": 90
+    },
+    {
+      "all": [
+        "30",
+        "booster bundle"
+      ],
+      "label": "Booster Bundle 30e",
+      "max": 55
+    },
+    {
+      "all": [
+        "celebrac",
+        "booster bundle"
+      ],
+      "label": "Booster Bundle 30e",
+      "max": 55
+    },
+    {
+      "all": [
+        "30"
+      ],
+      "any": [
+        "pegatinas",
+        "stickers"
+      ],
+      "label": "Colección con Pegatinas 30e",
+      "max": 32
+    },
+    {
+      "all": [
+        "30",
+        "blister"
+      ],
+      "label": "Blíster 2 sobres 30e",
+      "max": 26
+    },
+    {
+      "all": [
+        "30"
+      ],
+      "any": [
+        "caja de coleccion",
+        "collector"
+      ],
+      "label": "Caja de Colección 30e",
+      "max": 44
+    },
+    {
+      "all": [
+        "30",
+        "figura"
+      ],
+      "label": "Colección con Figura 30e",
+      "max": 60
+    },
+    {
+      "all": [
+        "30",
+        "lote"
+      ],
+      "label": "Lote 6 sobres 30e",
+      "max": 55
+    },
+    {
+      "all": [
+        "30",
+        "first partner"
+      ],
+      "label": "First Partner 30th Celebration JP",
+      "max": 30
+    },
+    {
+      "all": [
+        "mega lucario"
+      ],
+      "label": "Baraja Mega Lucario ex",
+      "max": 55
+    },
+    {
+      "all": [
+        "mega greninja"
+      ],
+      "label": "Baraja Mega-Greninja ex",
+      "max": 55
+    },
+    {
+      "all": [
+        "mega venusaur"
+      ],
+      "label": "Colección Premium Mega Venusaur ex",
+      "max": 68
+    },
+    {
+      "all": [
+        "mega",
+        "etb"
+      ],
+      "label": "ETB Méga-Évolution",
+      "max": 70
+    },
+    {
+      "all": [
+        "mega",
+        "elite trainer"
+      ],
+      "label": "ETB Méga-Évolution",
+      "max": 70
+    },
+    {
+      "all": [
+        "flammes fantasmagoriques",
+        "display"
+      ],
+      "label": "Display Flammes Fantasmagoriques",
+      "max": 200
+    },
+    {
+      "all": [
+        "fuegos fantasmales",
+        "display"
+      ],
+      "label": "Display Flammes Fantasmagoriques",
+      "max": 200
+    },
+    {
+      "all": [
+        "special box"
+      ],
+      "label": "Pokemon Center Special Box",
+      "max": 115
+    },
+    {
+      "all": [
+        "pokemon center"
+      ],
+      "label": "Pokemon Center Special Box",
+      "max": 115
+    },
+    {
+      "all": [
+        "grafaiai"
+      ],
+      "label": "Grafaiai ex Box",
+      "max": 44
+    },
+    {
+      "all": [
+        "one piece"
+      ],
+      "any": [
+        "booster box",
+        "display"
+      ],
+      "label": "One Piece Booster Box",
+      "max": 130,
+      "provisional": true
+    },
+    {
+      "all": [
+        "one piece",
+        "starter deck"
+      ],
+      "label": "One Piece Starter Deck",
+      "max": 15,
+      "provisional": true
+    },
+    {
+      "all": [
+        "one piece"
+      ],
+      "any": [
+        "double pack",
+        "bundle"
+      ],
+      "label": "One Piece Double Pack / Bundle",
+      "max": 30,
+      "provisional": true
+    },
+    {
+      "all": [
+        "riftbound"
+      ],
+      "any": [
+        "display",
+        "booster box"
+      ],
+      "label": "Riftbound Booster Display",
+      "max": 120,
+      "provisional": true
+    },
+    {
+      "all": [
+        "riftbound",
+        "gift of the rift"
+      ],
+      "label": "Riftbound Gift of the Rift Bundle",
+      "max": 120,
+      "provisional": true
+    },
+    {
+      "all": [
+        "riftbound",
+        "showdown"
+      ],
+      "label": "Riftbound Showdown Decks",
+      "max": 30,
+      "provisional": true
+    },
+    {
+      "all": [
+        "riftbound",
+        "proving grounds"
+      ],
+      "label": "Riftbound Proving Grounds",
+      "max": 35,
+      "provisional": true
+    },
+    {
+      "all": [
+        "riftbound",
+        "champion deck"
+      ],
+      "label": "Riftbound Champion Deck",
+      "max": 18,
+      "provisional": true
+    },
+    {
+      "all": [
+        "lorcana"
+      ],
+      "any": [
+        "booster box",
+        "display"
+      ],
+      "label": "Lorcana Booster Box",
+      "max": 130,
+      "provisional": true
+    },
+    {
+      "all": [
+        "lorcana",
+        "trove"
+      ],
+      "label": "Lorcana Illumineer's Trove",
+      "max": 50,
+      "provisional": true
+    },
+    {
+      "all": [
+        "lorcana",
+        "gift set"
+      ],
+      "label": "Lorcana Gift Set",
+      "max": 45,
+      "provisional": true
+    },
+    {
+      "all": [
+        "lorcana",
+        "blister"
+      ],
+      "label": "Lorcana Blister",
+      "max": 20,
+      "provisional": true
+    },
+    {
+      "all": [
+        "prismat",
+        "booster bundle"
+      ],
+      "label": "Booster Bundle Évolutions Prismatiques",
+      "max": 55,
+      "provisional": true
+    },
+    {
+      "all": [
+        "prismat",
+        "super premium"
+      ],
+      "label": "Super Premium Collection Prismatiques",
+      "max": 100,
+      "provisional": true
+    },
+    {
+      "all": [
+        "prismat",
+        "poster"
+      ],
+      "label": "Poster Collection Prismatiques",
+      "max": 40,
+      "provisional": true
+    },
+    {
+      "all": [
+        "booster bundle"
+      ],
+      "label": "Booster Bundle générique",
+      "max": 60
+    },
+    {
+      "all": [
+        "etb"
+      ],
+      "label": "ETB générique",
+      "max": 90
+    },
+    {
+      "all": [
+        "elite trainer"
+      ],
+      "label": "ETB générique",
+      "max": 90
+    },
+    {
+      "all": [
+        "display"
+      ],
+      "label": "Display / Booster Box générique",
+      "max": 180
+    },
+    {
+      "all": [
+        "booster box"
+      ],
+      "label": "Display / Booster Box générique",
+      "max": 180
+    },
+    {
+      "all": [
+        "coleccion"
+      ],
+      "label": "Collection générique",
+      "max": 70
+    },
+    {
+      "all": [
+        "collection"
+      ],
+      "label": "Collection générique",
+      "max": 70
+    },
+    {
+      "all": [
+        "box"
+      ],
+      "label": "Box générique",
+      "max": 70
+    }
+  ],
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+  "swiss_stores": [
+    "True Trainer"
+  ],
+  "discord_routing": {
+    "alertes-or": "Pépites : filtre prix + marge estimée positive, avec ping @everyone.",
+    "restocks": "Autres alertes passant le filtre (marge faible/négative ou revente inconnue), sans ping.",
+    "suisse": "Alertes suisses (devise CHF ou boutique suisse), ping @everyone seulement si marge positive.",
+    "drops": "Annonces de drops à venir (via post_drop.py), pas utilisé par la boucle de restocks.",
+    "general": "Salon #général : tests et discussion. Webhook de secours si un webhook de salon est absent."
+  },
+  "priority_families": [
+    {
+      "id": "pokemon-30th",
+      "name": "Pokémon 30th Anniversary / Celebración 30 Aniversario",
+      "languages": [
+        "FR",
+        "ES",
+        "EN",
+        "JP"
+      ],
+      "keywords_any": [
+        "30th",
+        "celebrac",
+        "30 aniversario",
+        "30 anniversaire",
+        "celebration 30"
+      ],
+      "note": "Tous les produits, toutes les langues. Seuils fixés par Youssef : ETB max 80 €, UPC max 270 €."
+    },
+    {
+      "id": "prismatic",
+      "name": "Pokémon Évolutions Prismatiques / Prismatic Evolutions",
+      "languages": [
+        "FR",
+        "ES",
+        "EN",
+        "JP"
+      ],
+      "keywords_any": [
+        "prismat"
+      ],
+      "note": "Tous les produits et langues. ETB max 90 € (cote 136,13 €)."
+    },
+    {
+      "id": "one-piece",
+      "name": "One Piece Card Game",
+      "languages": [
+        "FR",
+        "ES",
+        "EN",
+        "JP"
+      ],
+      "keywords_any": [
+        "one piece",
+        "op 18",
+        "op18",
+        "op 19",
+        "op19"
+      ],
+      "note": "Tout le scellé One Piece. Max provisoires (09/12/2026, à ajuster par Youssef)."
+    },
+    {
+      "id": "riftbound",
+      "name": "Riftbound (League of Legends TCG)",
+      "languages": [
+        "FR",
+        "EN"
+      ],
+      "keywords_any": [
+        "riftbound"
+      ],
+      "note": "Tout le scellé Riftbound. Max provisoires (09/12/2026, à ajuster par Youssef)."
+    },
+    {
+      "id": "lorcana",
+      "name": "Disney Lorcana",
+      "languages": [
+        "FR",
+        "ES",
+        "EN"
+      ],
+      "keywords_any": [
+        "lorcana"
+      ],
+      "note": "Tout le scellé Lorcana. Max provisoires (09/12/2026, à ajuster par Youssef)."
+    },
+    {
+      "id": "tcg-sealed",
+      "name": "Tout TCG scellé avec profit à la revente",
+      "languages": [
+        "FR",
+        "ES",
+        "EN",
+        "JP"
+      ],
+      "keywords_any": [],
+      "note": "Portée générale : tout produit scellé (booster box/display, ETB/équivalents, bundles, collections, tins, blisters) dont le prix passe le filtre et dont la marge est positive. Cartes à l'unité exclues."
+    }
+  ]
+}
