@@ -29,3 +29,25 @@
 2026-12-10T15:27:22+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Starter Deck ST-38 Baroque Works @ Frikinexo 19.95 €
 2026-12-10T15:27:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game - Illustration Box vol.9 (IB09) @ La Escotilla 34.99 €
 2026-12-10T15:27:22+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4755, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 21, 'nouveaux': 21}}
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres High Class Pack: MEGA Dream ex @ Cartas Mencey 104.95 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Llamas Obsidianas @ ElBazarTCG 5.49 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ Lava Loot TCG 194.99 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Lata Mega Charizard Y (Mega Charizard Y) @ Pokebaul 38.00 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Llamas Obsidianas @ ElBazarTCG 189.99 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Evoluciones en Paldea @ ElBazarTCG 199.99 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : au-dessus du max (100 €), ignoré — Caja colección super premium Evoluciones Prismáticas @ Kame House Cards 189.95 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : au-dessus du max (100 €), ignoré — Caja colección super premium Evoluciones Prismáticas @ Kame House Cards 299.00 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : au-dessus du max (44 €), ignoré — Caja colección Grafaiai ex @ Pokebaul 48.00 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ TCG Val 79.99 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ TCG Val 2.99 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Night) @ Kadoplay 499.90 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Ancient Roar @ El Duelista 95.00 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ El Duelista 75.00 €
+2026-12-11T07:47:10+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Day) @ Kadoplay 499.90 €
+2026-12-11T07:47:11+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-11T07:47:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Colección Artista de Barajas Meowth EX - Español @ CardZone 14.95 €
+2026-12-11T07:47:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG 30th Celebration Poster Collection - Inglés @ Kadoplay 44.90 €
+2026-12-11T07:47:13+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : 2026-27 Topps Hoops Basketball Mega Box CEE (PRE ORDER) | Tier Kards @ Tier Kards 65.00 €
+2026-12-11T07:47:13+00:00 [INFO] stocktcg : au-dessus du max (100 €), ignoré — Case x4 Super Premium Collection Evoluciones Prismáticas @ Darizard9 629.99 €
+2026-12-11T07:47:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game Illustration Box IB-10 @ Montalfan 34.99 €
+2026-12-11T07:47:13+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 15, 'nouveaux': 15}, 'shopify': {'variantes_vues': 4746, 'alertes': 3, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
