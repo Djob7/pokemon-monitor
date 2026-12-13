@@ -155,3 +155,13 @@
 2026-12-13T06:04:17+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Heroes Ascendentes Focused Fighters Premium Collection @ Lootmachine 270.00 €
 2026-12-13T06:04:17+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Heroes Ascendentes Focused Fighters Premium Collection @ Lootmachine 270.00 €
 2026-12-13T06:04:17+00:00 [INFO] Passe terminée : 7 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 15}, 'shopify': {'variantes_vues': 4758, 'alertes': 3, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
+2026-12-13T21:24:11+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Box White Flare Puzzle Magnet Set | Chino @ TCG Level 12.90 €
+2026-12-13T21:24:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Box Black Bolt Puzzle Magnet Set | Chino @ TCG Level 12.90 €
+2026-12-13T21:24:12+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Pokémon TCG - Pokémon TCG Unova Heavy Hitters Premium Collection Inglés @ JJCollection 129.98 €
+2026-12-13T21:24:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : (PREVENTA) One Piece - Booster Box EB-03 (JPN) @ GranCards 110.95 €
+2026-12-13T21:24:12+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — ONE PIECE / Starter Deck ST37 @ Factory Cards 20.95 €
+2026-12-13T21:24:12+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — ONE PIECE / Starter Deck ST38 @ Factory Cards 20.95 €
+2026-12-13T21:24:12+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound - Set One Origins Booster Display @ Factory Cards 160.00 €
+2026-12-13T21:24:12+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: Gift of the Rift Bundle @ Ninpo Store 129.95 €
+2026-12-13T21:24:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Showdown Deck Evelynn vs Seraphine Riftbound: League of Legends TCG @ Kame House Cards 19.95 €
+2026-12-13T21:24:13+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4771, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 19, 'nouveaux': 19}}
