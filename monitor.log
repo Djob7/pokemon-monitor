@@ -131,3 +131,27 @@
 2026-12-12T15:26:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game Premium Card Collection Live Action Edition Vol.2 Straw Hat Crew @ Ludus Belli 29.90 €
 2026-12-12T15:26:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Champions Deck Zed vs Shen Showdown Riftbound: League of Legends TCG @ Kame House Cards 13.95 €
 2026-12-12T15:26:21+00:00 [INFO] Passe terminée : 14 alerte(s) — {'rss': {'vus': 26, 'nouveaux': 26}, 'shopify': {'variantes_vues': 4756, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 15, 'nouveaux': 15}}
+2026-12-13T06:04:14+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Caos Creciente @ Shark Games Center 279.95 €
+2026-12-13T06:04:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección figura Celebración 30.º Aniversario (Mewtwo) @ KUROMA Store 59.90 €
+2026-12-13T06:04:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección figura Celebración 30.º Aniversario (Mew) @ KUROMA Store 59.90 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Fuerzas Temporales @ Shark Games Center 279.95 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ GranCards 174.95 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre MEGA Expansion 30th Celebration @ GranCards 9.50 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ Shark Games Center 179.95 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ Shark Games Center 119.95 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Inferno X @ Shark Games Center 209.95 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Oscuridad Absoluta @ ElBazarTCG 6.49 €
+2026-12-13T06:04:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección tech sticker Celebración 30.º Aniversario (Alolan Exeggutor) @ The Booster Box 33.90 €
+2026-12-13T06:04:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección tech sticker Celebración 30.º Aniversario (Lucario) @ The Booster Box 33.90 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Evoluciones en Paldea @ ElBazarTCG 5.99 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Llamas Obsidianas @ ElBazarTCG 5.59 €
+2026-12-13T06:04:15+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ Elite Store TCG 72.95 €
+2026-12-13T06:04:16+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-13T06:04:16+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Mega Brave | Japonés @ TCG Level 74.90 €
+2026-12-13T06:04:17+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Display Glorious Victors (inglés) | Tier Kards @ Tier Kards 110.00 €
+2026-12-13T06:04:17+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Display Glorious Victors (inglés) | Tier Kards @ Tier Kards 99.00 €
+2026-12-13T06:04:17+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Heroes Ascendentes Focused Fighters Premium Collection @ Lootmachine 270.00 €
+2026-12-13T06:04:17+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Heroes Ascendentes Focused Fighters Premium Collection @ Lootmachine 270.00 €
+2026-12-13T06:04:17+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Heroes Ascendentes Focused Fighters Premium Collection @ Lootmachine 270.00 €
+2026-12-13T06:04:17+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Heroes Ascendentes Focused Fighters Premium Collection @ Lootmachine 270.00 €
+2026-12-13T06:04:17+00:00 [INFO] Passe terminée : 7 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 15}, 'shopify': {'variantes_vues': 4758, 'alertes': 3, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
