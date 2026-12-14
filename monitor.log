@@ -165,3 +165,41 @@
 2026-12-13T21:24:12+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: Gift of the Rift Bundle @ Ninpo Store 129.95 €
 2026-12-13T21:24:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Showdown Deck Evelynn vs Seraphine Riftbound: League of Legends TCG @ Kame House Cards 19.95 €
 2026-12-13T21:24:13+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4771, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 19, 'nouveaux': 19}}
+2026-12-14T09:39:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Inferno X @ La Casa de Kartus 145.95 €
+2026-12-14T09:39:20+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección premium Celebración 30.º Aniversario @ Padis Store 82.64 €
+2026-12-14T09:39:20+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mew) @ Padis Store 66.11 €
+2026-12-14T09:39:20+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mewtwo) @ Padis Store 66.11 €
+2026-12-14T09:39:20+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Night) @ Padis Store 330.57 €
+2026-12-14T09:39:20+00:00 [INFO] RSS : au-dessus du max (55 €), ignoré — Booster Bundle Celebración 30.º Aniversario @ AllInTCG 89.95 €
+2026-12-14T09:39:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Carpeta) @ AllInTCG 69.95 €
+2026-12-14T09:39:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Póster) @ AllInTCG 49.95 €
+2026-12-14T09:39:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección tech sticker Celebración 30.º Aniversario (Alolan Exeggutor) @ AllInTCG 29.95 €
+2026-12-14T09:39:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección tech sticker Celebración 30.º Aniversario (Lucario) @ AllInTCG 29.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Elite Trainer Box Dominio Delta @ AllInTCG 89.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Oscuridad Absoluta (Binacle) @ AllInTCG 14.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : au-dessus du max (80 €), ignoré — Elite Trainer Box Celebración 30.º Aniversario (Pokémon Center) @ Iberian Collect 299.99 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Abyss Eye @ KUROMA Store 74.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ KUROMA Store 74.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres High Class Pack: MEGA Dream ex @ KUROMA Store 108.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Brave @ KUROMA Store 74.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ KUROMA Store 189.00 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Symphonia @ KUROMA Store 74.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Ninja Spinner @ KUROMA Store 74.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ KUROMA Store 74.90 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Terastal Fest ex @ GranCards 129.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Nihil Zero @ GranCards 62.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Caos Creciente (Charmeleon) @ Factory Cards TCG 21.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Oscuridad Absoluta (Binacle) @ Factory Cards TCG 23.00 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Abyss Eye @ Cardsthago 78.95 €
+2026-12-14T09:39:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Dominio Delta (Seel) @ Cardsthago 17.95 €
+2026-12-14T09:39:23+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 30th Anniversary Binder Collection [ENG] @ AllInTCG 69.95 €
+2026-12-14T09:39:23+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Electrode de Hisui V Box - POKÉMON - Español @ TodoHits 37.99 €
+2026-12-14T09:39:23+00:00 [INFO] stocktcg : au-dessus du max (44 €), ignoré — Caja de Colección Premium Cartas Pokemon 30 Aniversario Español @ GAME 57.99 €
+2026-12-14T09:39:23+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Illustration Box Vol.6 – One Piece Card Game Inglés @ Manavortex 104.90 €
+2026-12-14T09:39:23+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP-12 Booster Box – Legacy of the Master – One Piece Card Game @ Manavortex 219.90 €
+2026-12-14T09:39:23+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP-18 Booster Box -The Dominance of God – One Piece Card Game @ Manavortex 160.00 €
+2026-12-14T09:39:23+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP-17 Booster Box – One Piece Card Game @ Manavortex 174.90 €
+2026-12-14T09:39:23+00:00 [INFO] stocktcg : au-dessus du max (18 €), ignoré — RIFTBOUND: LEAGUE OF LEGENDS TCG – CHAMPION DECK – VEX- Inglés @ Manavortex 30.00 €
+2026-12-14T09:39:24+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – VENDETTA BOOSTER BOX (24 sobres) – Inglés @ Manavortex 89.90 €
+2026-12-14T09:39:24+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – RADIANCE BOOSTER BOX @ Manavortex 74.90 €
+2026-12-14T09:39:24+00:00 [INFO] Passe terminée : 8 alerte(s) — {'rss': {'vus': 27, 'nouveaux': 27}, 'shopify': {'variantes_vues': 4770, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 16, 'nouveaux': 16}}
