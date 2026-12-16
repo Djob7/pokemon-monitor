@@ -285,3 +285,20 @@
 2026-12-16T02:56:21+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — ST38 Baroque Works – Starter Deck – One Piece TCG @ Monarka TCG 19.95 €
 2026-12-16T02:56:21+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Anime 25th Collection - One Piece Card Game EB-02 Japonés @ Kame House Cards 149.95 €
 2026-12-16T02:56:21+00:00 [INFO] Passe terminée : 14 alerte(s) — {'rss': {'vus': 28, 'nouveaux': 28}, 'shopify': {'variantes_vues': 4784, 'alertes': 10, 'boutiques': 15}, 'stocktcg': {'vus': 16, 'nouveaux': 16}}
+2026-12-16T14:10:58+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Carpeta) @ Card Crack 64.95 €
+2026-12-16T14:10:58+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección premium Celebración 30.º Aniversario @ Elite Store TCG 84.95 €
+2026-12-16T14:10:59+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección figura Celebración 30.º Aniversario (Mew) @ Factory Cards TCG 52.95 €
+2026-12-16T14:10:59+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Day) @ Area 151 350.00 €
+2026-12-16T14:10:59+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio Celebración 30.º Aniversario (Espeon ex) @ Noraku 55.90 €
+2026-12-16T14:10:59+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-16T14:11:01+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Naruto Mythos TCG | 4 Sobres Special Box Set 2 Shinobi Shiren "KAKASHI VS ZABUZA" @ Pokemillon 19.90 €
+2026-12-16T14:11:01+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Celebraciones 30th Ditto Premium Collection - Inglés @ Elite Store TCG 89.95 €
+2026-12-16T14:11:01+00:00 [INFO] stocktcg : au-dessus du max (26 €), ignoré — POKEMON TCG 30 ANIVERSARIO BLISTER 4 SOBRES + PROMOCIONAL Español @ Passarella 39.95 €
+2026-12-16T14:11:01+00:00 [INFO] ALERTE Discord envoyée [#restocks] : POKEMON TCG 30 ANIVERSARIO COLECCION POSTER + 3 SOBRES EN Español 1 UNIDAD POR PERSONA @ Passarella 38.95 €
+2026-12-16T14:11:01+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — POKÉMON TCG MEGAEVOLUCIÓN DOMINIO DELTA ETB CAJA DE ENTRENADOR ÉLITE Español @ Passarella 64.95 €
+2026-12-16T14:11:02+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokemon TCG: Colección Artista de Barajas Español @ CardCrack 14.95 €
+2026-12-16T14:11:02+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game - Premium Extra Booster Display PEB-01 - EN @ ISEKAI Alcorcón 149.00 €
+2026-12-16T14:11:02+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : OP-19 Booster Box @ ISEKAI Alcorcón 139.99 €
+2026-12-16T14:11:02+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG Starter Deck ST-32 Inglés @ Goblin Trader 19.99 €
+2026-12-16T14:11:02+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP-17 Booster Box – One Piece Card Game @ Manavortex 174.90 €
+2026-12-16T14:11:02+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 20, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4776, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
