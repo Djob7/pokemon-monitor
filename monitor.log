@@ -327,3 +327,15 @@
 2026-12-16T22:14:04+00:00 [INFO] ALERTE Discord envoyée [#restocks] : EB05 HEROINES VOL. 2 BOOSTER BOX Japonés @ POKEPOKECARDS 84.99 €
 2026-12-16T22:14:04+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : ONE PIECE BOOSTER BOX 18 Japonés @ POKEPOKECARDS 79.99 €
 2026-12-16T22:14:04+00:00 [INFO] Passe terminée : 11 alerte(s) — {'rss': {'vus': 19, 'nouveaux': 19}, 'shopify': {'variantes_vues': 4772, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 11, 'nouveaux': 11}}
+2026-12-17T02:33:39+00:00 [WARN] stocktcg.es [One Piece] : section 'Últimos restocks' introuvable
+2026-12-17T02:33:40+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebraciones 30 Aniversario Ex Box Collection Mewtwo - Español @ Kadoplay 59.90 €
+2026-12-17T02:33:41+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Godzilla Card Game Booster Display 12 Sobres Overlord Zero vol. 5 @ Pokemillon 45.90 €
+2026-12-17T02:33:41+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Weiss Schwarz Booster Box 10 Sobres Persona 30th Anniversary @ Pokemillon 53.90 €
+2026-12-17T02:33:41+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Weiss Schwarz Booster Box 10 Sobres BanG Dream! [Mugendai Mewtype] @ Pokemillon 39.90 €
+2026-12-17T02:33:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Terastal Gathering Tin Collection Box CSV9.5C @ Pokemillon 12.99 €
+2026-12-17T02:33:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Terastal Gathering Tin Collection Box CSV9.5C @ Pokemillon 12.99 €
+2026-12-17T02:33:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Terastal Gathering Tin Collection Box CSV9.5C @ Pokemillon 12.99 €
+2026-12-17T02:33:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Terastal Gathering Tin Collection Box CSV9.5C @ Pokemillon 12.99 €
+2026-12-17T02:33:42+00:00 [INFO] stocktcg : au-dessus du max (40 €), ignoré — Chaos Rising Booster Bundle Inglés @ La Casa de Kartus 44.95 €
+2026-12-17T02:33:42+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Caja de 24 sobres de Spiritforged – Booster Box Riftbound TCG Inglés @ KUROMA Store 134.90 €
+2026-12-17T02:33:43+00:00 [INFO] Passe terminée : 8 alerte(s) — {'rss': {'vus': 19, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4776, 'alertes': 8, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
