@@ -339,3 +339,14 @@
 2026-12-17T02:33:42+00:00 [INFO] stocktcg : au-dessus du max (40 €), ignoré — Chaos Rising Booster Bundle Inglés @ La Casa de Kartus 44.95 €
 2026-12-17T02:33:42+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Caja de 24 sobres de Spiritforged – Booster Box Riftbound TCG Inglés @ KUROMA Store 134.90 €
 2026-12-17T02:33:43+00:00 [INFO] Passe terminée : 8 alerte(s) — {'rss': {'vus': 19, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4776, 'alertes': 8, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-17T08:51:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ La Casa de Kartus 154.95 €
+2026-12-17T08:51:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Nihil Zero @ KUROMA Store 74.90 €
+2026-12-17T08:51:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Dominio Delta (Seel) @ La Tienda de las Cartas 19.95 €
+2026-12-17T08:51:49+00:00 [INFO] RSS : pas de prix, ignoré — Mazo de inicio de liga (Origin Forme Palkia VSTAR) @ Amazon.es
+2026-12-17T08:51:50+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : 30th Celebration JP Booster Box - 30th Celebration JP @ El Duelista 85.00 €
+2026-12-17T08:51:50+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon MEGA Dream ex Booster Box [M2A] @ El Duelista 95.00 €
+2026-12-17T08:51:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon White Flare Booster Box [SV11W] @ El Duelista 65.00 €
+2026-12-17T08:51:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon Black Bolt Booster Box [SV11B] @ El Duelista 65.00 €
+2026-12-17T08:51:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : CBB7C: Gem Pack Vol. 7 Booster Box - Gem Pack Vol. 7 @ El Duelista 50.00 €
+2026-12-17T08:51:51+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: Legacy display @ Micelion Games 124.95 €
+2026-12-17T08:51:51+00:00 [INFO] Passe terminée : 5 alerte(s) — {'rss': {'vus': 20, 'nouveaux': 4}, 'shopify': {'variantes_vues': 4777, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 9, 'nouveaux': 9}}
