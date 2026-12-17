@@ -401,3 +401,7 @@
 2026-12-17T19:59:14+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game: Starter Deck ST-38 @ Flashstore 26.90 €
 2026-12-17T19:59:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : League Of Legends TCG - Riftbound: GIFT OF THE RIFT BUNDLE @ Elite Store TCG 119.95 €
 2026-12-17T19:59:15+00:00 [INFO] Passe terminée : 7 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4769, 'alertes': 3, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
+2026-12-17T23:33:18+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-17T23:33:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Illustration Collections Series 3 | Español @ TCG Level 31.90 €
+2026-12-17T23:33:18+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box 20 Sobres Pokémon 30th Celebration m6a Japonés @ Pokemillon 146.90 €
+2026-12-17T23:33:18+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4774, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 11, 'nouveaux': 11}}
