@@ -405,3 +405,8 @@
 2026-12-17T23:33:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Illustration Collections Series 3 | Español @ TCG Level 31.90 €
 2026-12-17T23:33:18+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box 20 Sobres Pokémon 30th Celebration m6a Japonés @ Pokemillon 146.90 €
 2026-12-17T23:33:18+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4774, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 11, 'nouveaux': 11}}
+2026-12-18T02:43:41+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-18T02:43:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Flesh & Blood | Booster Box 24 Sobres Super Slam @ Pokemillon 99.90 €
+2026-12-18T02:43:43+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Illustration Collections Pokémon 30th Anniversary @ Pokemillon 22.90 €
+2026-12-18T02:43:43+00:00 [INFO] stocktcg : au-dessus du max (30 €), ignoré — 9 Cajas First Partner Illustration Collections Pokémon 30th Anniversary @ Pokemillon 169.90 €
+2026-12-18T02:43:43+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4772, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
