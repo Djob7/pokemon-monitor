@@ -418,3 +418,26 @@
 2026-12-18T08:54:27+00:00 [WARN] stocktcg.es [One Piece] : section 'Últimos restocks' introuvable
 2026-12-18T08:54:27+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
 2026-12-18T08:54:29+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 12, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4772, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 8, 'nouveaux': 8}}
+2026-12-18T15:40:05+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres VSTAR Universe @ Reino de Cartas 249.99 €
+2026-12-18T15:40:05+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ Reino de Cartas 6.50 €
+2026-12-18T15:40:05+00:00 [INFO] RSS : produit hors seuils, ignoré — Mini lata Evoluciones Prismáticas (Espeon) @ Reino de Cartas 23.99 €
+2026-12-18T15:40:05+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección figura Celebración 30.º Aniversario (Mew) @ Elite Store TCG 59.95 €
+2026-12-18T15:40:05+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Dominio Delta @ AllInTCG 184.95 €
+2026-12-18T15:40:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Black Bolt SV11B | Coreano @ TCG Level 55.90 €
+2026-12-18T15:40:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Glory Of The Team Rocket SV10 | Coreano @ TCG Level 55.90 €
+2026-12-18T15:40:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Storm Emerald | Coreano @ TCG Level 58.90 €
+2026-12-18T15:40:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box White Flare SV11W  | Coreano @ TCG Level 55.90 €
+2026-12-18T15:40:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Colección con Figura 30 Aniversario Mewtwo – Español @ TopRocketShop 52.90 €
+2026-12-18T15:40:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 2026 Topps Stadium Club Baseball Mega Box SE (PREORDER 13/01/27)| Tier Kards @ Tier Kards 60.99 €
+2026-12-18T15:40:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 2026 Topps Stadium Club Baseball Value Box SE (PRE ORDER 13/01/27)| Tier Kards @ Tier Kards 29.99 €
+2026-12-18T15:40:09+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Heroes Ascendentes Booster Bundle Inglés @ Flashstore 89.90 €
+2026-12-18T15:40:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Colección con Figura 30 Aniversario Mewtwo – Español @ TopRocket 52.90 €
+2026-12-18T15:40:09+00:00 [INFO] stocktcg : au-dessus du max (90 €), ignoré — Elite Trainer Box Pokémon Surging Sparks y Chispas Fulgurantes Español @ Kame House Cards 124.95 €
+2026-12-18T15:40:09+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Colección Premium Ditto Celebración 30° Aniversario Inglés @ Kame House Cards 89.95 €
+2026-12-18T15:40:09+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Colección Premium Ditto Celebración 30° Aniversario Español @ Kame House Cards 79.95 €
+2026-12-18T15:40:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box EB-03 Heroines Edition - (Idioma Japonés ) @ SurCollect 134.95 €
+2026-12-18T15:40:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box OP-14 Heroes of the Blue Sea - (Idioma Japonés ) @ SurCollect 97.95 €
+2026-12-18T15:40:09+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — BOX ONE PIECE CARD GAME EB-05 EXTRA BOOSTER HEROINES EDITION VOL. 2 @ Frikibunker 189.99 €
+2026-12-18T15:40:10+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box OP-13 Carrying on his will - (Idioma Japonés ) @ SurCollect 159.95 €
+2026-12-18T15:40:10+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – VENDETTA BOOSTER BOX (24 sobres) – Inglés @ Manavortex 89.90 €
+2026-12-18T15:40:10+00:00 [INFO] Passe terminée : 13 alerte(s) — {'rss': {'vus': 10, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4782, 'alertes': 7, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
