@@ -410,3 +410,11 @@
 2026-12-18T02:43:43+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Illustration Collections Pokémon 30th Anniversary @ Pokemillon 22.90 €
 2026-12-18T02:43:43+00:00 [INFO] stocktcg : au-dessus du max (30 €), ignoré — 9 Cajas First Partner Illustration Collections Pokémon 30th Anniversary @ Pokemillon 169.90 €
 2026-12-18T02:43:43+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4772, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-18T08:54:27+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Puños Fluidos @ Todo Saint Seiya 39.90 €
+2026-12-18T08:54:27+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio 30th CELEBRATION Premium Deck Set Espeon & Umbreon @ Todo Rocket Shop 139.90 €
+2026-12-18T08:54:27+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección (First Partner Illustration Serie 3) @ Metamorph Center 39.95 €
+2026-12-18T08:54:27+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Puños Fluidos @ Todo Saint Seiya 189.00 €
+2026-12-18T08:54:27+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Puños Fluidos @ Todo Saint Seiya 67.00 €
+2026-12-18T08:54:27+00:00 [WARN] stocktcg.es [One Piece] : section 'Últimos restocks' introuvable
+2026-12-18T08:54:27+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-18T08:54:29+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 12, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4772, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 8, 'nouveaux': 8}}
