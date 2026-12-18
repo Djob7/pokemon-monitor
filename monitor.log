@@ -461,3 +461,14 @@
 2026-12-18T20:07:34+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game – ST-37 Starter Deck @ Montalfan 18.99 €
 2026-12-18T20:07:34+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game – ST-38 Starter Deck @ Montalfan 18.99 €
 2026-12-18T20:07:34+00:00 [INFO] Passe terminée : 12 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 16}, 'shopify': {'variantes_vues': 4786, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
+2026-12-18T23:43:12+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio 30th CELEBRATION Premium Deck Set Espeon & Umbreon @ AllInTCG 129.95 €
+2026-12-18T23:43:12+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Dominio Delta @ ElBazarTCG 5.49 €
+2026-12-18T23:43:12+00:00 [INFO] RSS : au-dessus du max (100 €), ignoré — Caja colección super premium Evoluciones Prismáticas @ Cartas Mencey 259.95 €
+2026-12-18T23:43:12+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Dominio Delta @ Factory Cards TCG 200.00 €
+2026-12-18T23:43:12+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección premium Origen Perdido (Origin Forme Dialga VSTAR) @ SurCollect 84.95 €
+2026-12-18T23:43:12+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección premium Origen Perdido (Origin Forme Palkia VSTAR) @ SurCollect 84.95 €
+2026-12-18T23:43:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Mazo de inicio de liga (Mega Lucario ex) @ BimbaCards 31.90 €
+2026-12-18T23:43:14+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-18T23:43:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box IB09 + IB10 – One Piece Card Game @ ZIAL TCG 64.95 €
+2026-12-18T23:43:15+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG Starter Deck ST-32 Inglés @ Goblin Trader 19.99 €
+2026-12-18T23:43:15+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 23, 'nouveaux': 7}, 'shopify': {'variantes_vues': 4788, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
