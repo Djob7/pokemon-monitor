@@ -472,3 +472,9 @@
 2026-12-18T23:43:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box IB09 + IB10 – One Piece Card Game @ ZIAL TCG 64.95 €
 2026-12-18T23:43:15+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG Starter Deck ST-32 Inglés @ Goblin Trader 19.99 €
 2026-12-18T23:43:15+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 23, 'nouveaux': 7}, 'shopify': {'variantes_vues': 4788, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-19T02:44:00+00:00 [INFO] ALERTE Discord envoyée [#restocks] : OP - One Piece Card Game Gift Collection ONE PIECE Heroines - EN @ Minas de Moria 60.00 €
+2026-12-19T02:44:00+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game – Pack 4 Starter Decks Super Pre-Release 2022 (ST01-ST04) – 1st Editio @ Pokemillon 5990.00 €
+2026-12-19T02:44:00+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box IB09 + IB10 – One Piece Card Game @ ZIAL TCG 64.95 €
+2026-12-19T02:44:00+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG Starter Deck ST-32 Inglés @ Goblin Trader 19.99 €
+2026-12-19T02:44:00+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends TCG - Gift of the Rift Bundle – Inglés @ Cartinha Brilhante 149.95 €
+2026-12-19T02:44:00+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 22, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4787, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
