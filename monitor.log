@@ -503,3 +503,17 @@
 2026-12-19T14:43:39+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game: Illustration Box IB-09 - Inglés @ Three Stones Games 29.95 €
 2026-12-19T14:43:39+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — BOX ONE PIECE CARD GAME OP-18 @ Frikibunker 189.99 €
 2026-12-19T14:43:39+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4791, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Abyss Eye @ GranCards 2.60 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Nihil Zero @ GranCards 2.50 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Ninja Spinner @ GranCards 2.60 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ GranCards 2.50 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Terastal Fest ex @ GranCards 16.20 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Elite Trainer Box Dominio Delta @ BimbaCards 89.90 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ La Bóveda Friki 2.75 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Nihil Zero @ La Bóveda Friki 2.85 €
+2026-12-19T18:55:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Abyss Eye @ La Bóveda Friki 2.95 €
+2026-12-19T18:55:20+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-19T18:55:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Pokémon 8th Generation 30th Celebration | Japonés @ TCG Level 23.90 €
+2026-12-19T18:55:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Pokémon 8th Generation 30th Celebration - Japonés @ TCG Level 23.90 €
+2026-12-19T18:55:22+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece - OP17 The World's Strongest Warriors Booster Box @ Factory Cards 175.00 €
+2026-12-19T18:55:22+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 19, 'nouveaux': 9}, 'shopify': {'variantes_vues': 4792, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
