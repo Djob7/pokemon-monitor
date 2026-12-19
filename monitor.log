@@ -483,3 +483,23 @@
 2026-12-19T08:41:44+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game – Pack 4 Starter Decks Super Pre-Release 2022 (ST01-ST04) – 1st Editio @ Pokemillon 5990.00 €
 2026-12-19T08:41:44+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends TCG - Gift of the Rift Bundle – Inglés @ Cartinha Brilhante 149.95 €
 2026-12-19T08:41:44+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 22, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4789, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 11, 'nouveaux': 11}}
+2026-12-19T14:43:36+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Abyss Eye @ TCG Val 2.99 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mew) @ AllInTCG 79.95 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mewtwo) @ AllInTCG 79.95 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ AllInTCG 59.95 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Oscuridad Absoluta (Binacle) @ Compis TCG 24.99 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 1 sobre Llamas Obsidianas (Annihilape) @ Pokebank 59.99 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Day) @ Cartas Mencey 399.95 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Night) @ Cartas Mencey 399.95 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Chispas Fulgurantes @ Mana Vortex 139.90 €
+2026-12-19T14:43:36+00:00 [INFO] RSS : au-dessus du max (100 €), ignoré — Caja colección super premium Evoluciones Prismáticas @ Tierkards 165.00 €
+2026-12-19T14:43:37+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-19T14:43:38+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Dominio Delta ETB Inglés @ Flashstore 79.90 €
+2026-12-19T14:43:38+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG White Flare Slim Booster Box Chino @ Jatosto TCG 45.00 €
+2026-12-19T14:43:38+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece - OP17 The World's Strongest Warriors Booster Box @ Factory Cards 175.00 €
+2026-12-19T14:43:38+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game - Blue/Black "Baroque Works" Starter Deck (ST38) @ La Escotilla 19.99 €
+2026-12-19T14:43:38+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece OP-18 The Dominance of God – Booster Box Inglés @ SuperCollectors 6.50 €
+2026-12-19T14:43:39+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece EB-05 Heroines Edition Vol.2 – Booster Box Inglés @ SuperCollectors 6.90 €
+2026-12-19T14:43:39+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game: Illustration Box IB-09 - Inglés @ Three Stones Games 29.95 €
+2026-12-19T14:43:39+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — BOX ONE PIECE CARD GAME OP-18 @ Frikibunker 189.99 €
+2026-12-19T14:43:39+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 24, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4791, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
