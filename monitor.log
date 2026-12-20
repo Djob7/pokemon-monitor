@@ -536,3 +536,7 @@
 2026-12-20T05:45:44+00:00 [WARN] stocktcg.es [One Piece] : section 'Últimos restocks' introuvable
 2026-12-20T05:45:44+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
 2026-12-20T05:45:44+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 22, 'nouveaux': 2}, 'shopify': {'variantes_vues': 4789, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 8, 'nouveaux': 8}}
+2026-12-20T11:14:49+00:00 [WARN] stocktcg.es [One Piece] : section 'Últimos restocks' introuvable
+2026-12-20T11:14:49+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-20T11:14:50+00:00 [INFO] ALERTE Discord envoyée [#restocks] : PARTICIPACIÓN APERTURA DIRECTO Topps UCC Merlin 2025-26 - Breakers Delight Box @ Darizard9 54.99 €
+2026-12-20T11:14:50+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 22, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4788, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 8, 'nouveaux': 8}}
