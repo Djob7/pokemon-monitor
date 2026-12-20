@@ -554,3 +554,9 @@
 2026-12-20T16:14:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: League of Legends TCG – Gift of the Rift Bundle – EN @ EGD Games 109.95 €
 2026-12-20T16:14:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – UNLEASHED BOOSTER BOX (24 sobres) – Inglés @ Manavortex 114.90 €
 2026-12-20T16:14:22+00:00 [INFO] Passe terminée : 5 alerte(s) — {'rss': {'vus': 19, 'nouveaux': 6}, 'shopify': {'variantes_vues': 4787, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
+2026-12-20T20:10:58+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner Illustration Collections Series 3 | Español @ TCG Level 31.90 €
+2026-12-20T20:10:59+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja Colección con Figura Mewtwo Celebración 30 Aniversario - Español @ Cartadia 59.90 €
+2026-12-20T20:10:59+00:00 [INFO] stocktcg : au-dessus du max (55 €), ignoré — Booster Bundle 30 aniversario Pokémon @ Compis TCG 69.99 €
+2026-12-20T20:10:59+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Gift Collection - Heroines (GC-2026) @ GrilleCards 59.95 €
+2026-12-20T20:11:00+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: League of Legends TCG – Gift of the Rift Bundle – EN @ EGD Games 109.95 €
+2026-12-20T20:11:00+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4787, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
