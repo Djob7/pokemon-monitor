@@ -540,3 +540,17 @@
 2026-12-20T11:14:49+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
 2026-12-20T11:14:50+00:00 [INFO] ALERTE Discord envoyée [#restocks] : PARTICIPACIÓN APERTURA DIRECTO Topps UCC Merlin 2025-26 - Breakers Delight Box @ Darizard9 54.99 €
 2026-12-20T11:14:50+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 22, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4788, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 8, 'nouveaux': 8}}
+2026-12-20T16:14:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Dominio Delta (18 sobres) @ CardZone 89.95 €
+2026-12-20T16:14:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Oscuridad Absoluta @ ToyFinder 6.99 €
+2026-12-20T16:14:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Oscuridad Absoluta (Binacle) @ ToyFinder 21.99 €
+2026-12-20T16:14:19+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Oscuridad Absoluta @ ToyFinder 84.99 €
+2026-12-20T16:14:19+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección premium Celebración 30.º Aniversario @ The Poke Shop 87.95 €
+2026-12-20T16:14:19+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Puños Fluidos (Wimpod) @ BimbaCards 18.90 €
+2026-12-20T16:14:20+00:00 [INFO] stocktcg : au-dessus du max (100 €), ignoré — Pack 2 Super Premium Evoluciones Prismáticas @ Darizard9 319.99 €
+2026-12-20T16:14:20+00:00 [INFO] stocktcg : au-dessus du max (100 €), ignoré — Super Premium Collection Evoluciones Prismáticas @ Darizard9 159.99 €
+2026-12-20T16:14:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box IB-12 Inglés – One Piece Card Game @ La Charca TCG 35.00 €
+2026-12-20T16:14:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box IB-11 Inglés – One Piece Card Game @ La Charca TCG 35.00 €
+2026-12-20T16:14:21+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece OP-17 The World’s Strongest Warriors — Booster Box Inglés sellada @ Nexus Cards Spain 228.70 €
+2026-12-20T16:14:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: League of Legends TCG – Gift of the Rift Bundle – EN @ EGD Games 109.95 €
+2026-12-20T16:14:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – UNLEASHED BOOSTER BOX (24 sobres) – Inglés @ Manavortex 114.90 €
+2026-12-20T16:14:22+00:00 [INFO] Passe terminée : 5 alerte(s) — {'rss': {'vus': 19, 'nouveaux': 6}, 'shopify': {'variantes_vues': 4787, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
