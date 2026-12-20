@@ -560,3 +560,10 @@
 2026-12-20T20:10:59+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Gift Collection - Heroines (GC-2026) @ GrilleCards 59.95 €
 2026-12-20T20:11:00+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: League of Legends TCG – Gift of the Rift Bundle – EN @ EGD Games 109.95 €
 2026-12-20T20:11:00+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4787, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
+2026-12-20T23:39:39+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Evoluciones de Paldea ETB @ Flashstore 56.90 €
+2026-12-20T23:39:39+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Mascarada Crepuscular ETB @ Flashstore 63.90 €
+2026-12-20T23:39:39+00:00 [INFO] stocktcg : au-dessus du max (90 €), ignoré — Juntos de Aventuras ETB @ Flashstore 109.90 €
+2026-12-20T23:39:39+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Starter Deck Display ST-38 Inglés - One Piece Card Game @ Dark Ritual TCG 20.00 €
+2026-12-20T23:39:40+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Starter Deck Display ST-37 Inglés - One Piece Card Game @ Dark Ritual TCG 20.00 €
+2026-12-20T23:39:40+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Riftbound: League of Legends Vendetta Box @ Flashstore 123.90 €
+2026-12-20T23:39:40+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4786, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 15, 'nouveaux': 15}}
