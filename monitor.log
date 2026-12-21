@@ -571,3 +571,43 @@
 2026-12-21T02:42:42+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Starter Deck Display ST-37 Inglés - One Piece Card Game @ Dark Ritual TCG 20.00 €
 2026-12-21T02:42:42+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Riftbound: League of Legends Vendetta Box @ Flashstore 123.90 €
 2026-12-21T02:42:42+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4787, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 15, 'nouveaux': 15}}
+2026-12-21T09:46:30+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección Celebración 30.º Aniversario (Sylveon ex) @ Tiger Cards 179.95 €
+2026-12-21T09:46:30+00:00 [INFO] RSS : produit hors seuils, ignoré — Mini lata Vibrant Paldea (Arboliva) @ Tiger Cards 154.95 €
+2026-12-21T09:46:30+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Greninja ex) @ Tiger Cards 54.95 €
+2026-12-21T09:46:31+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Sylveon ex) @ Tiger Cards 54.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres The Glory of Team Rocket @ Todo Rocket Shop 169.90 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Abyss Eye @ Todo Rocket Shop 59.90 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Symphonia @ Todo Rocket Shop 69.90 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Night) @ Elite Store TCG 389.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Dominio Delta (Seel) @ Monarka TCG 19.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Dominio Delta @ Monarka TCG 189.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Elite Trainer Box Dominio Delta @ Monarka TCG 68.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : au-dessus du max (300 €), ignoré — Caja colección ultra premium Celebración 30.º Aniversario (Day) @ Elite Store TCG 329.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Inferno X @ Elite Store TCG 5.00 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Abyss Eye @ Elite Store TCG 2.50 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Aura Seeker @ Elite Store TCG 2.50 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre High Class Pack: MEGA Dream ex @ Elite Store TCG 10.50 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre MEGA Expansion 30th Celebration @ Elite Store TCG 8.00 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Mega Symphonia @ Elite Store TCG 2.50 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Pokemon Card 151 @ Elite Store TCG 20.00 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ Elite Store TCG 2.50 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Terastal Fest ex @ Elite Store TCG 14.50 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Dominio Delta (Seel) @ Todo Rocket Shop 19.90 €
+2026-12-21T09:46:31+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Caos Creciente @ Tiger Cards 79.95 €
+2026-12-21T09:46:31+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Oscuridad Absoluta @ Tiger Cards 79.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : au-dessus du max (115 €), ignoré — Caja colección Special Box Collections (Hiroshima, Pokémon Center) @ Tiger Cards 144.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : au-dessus du max (115 €), ignoré — Caja colección especial Special Box Collections (Pokémon Center) @ Tiger Cards 139.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Black Bolt @ Tiger Cards 184.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Inferno X @ Tiger Cards 159.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Ninja Spinner @ Tiger Cards 84.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ Tiger Cards 89.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Super Electric Breaker @ Tiger Cards 239.95 €
+2026-12-21T09:46:31+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Mega Brave @ Elite Store TCG 2.50 €
+2026-12-21T09:46:32+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG: 30th Celebration Tech Sticker Collection Español @ Universe TCG 35.00 €
+2026-12-21T09:46:33+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ONE PIECE TCG: DEVIL FRUITS COLLECTION VOLUME 3 (DF-03) @ Manavortex 39.90 €
+2026-12-21T09:46:33+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box Vol. 8 «Kid/Killer» – One Piece Card Game @ Manavortex 42.90 €
+2026-12-21T09:46:33+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — EB05 Booster Box -Heroines Edition Vol.2 – One Piece Card Game @ Manavortex 180.00 €
+2026-12-21T09:46:33+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP-17 Booster Box – One Piece Card Game @ Manavortex 174.90 €
+2026-12-21T09:46:33+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – UNLEASHED BOOSTER BOX (24 sobres) – Inglés @ Manavortex 114.90 €
+2026-12-21T09:46:34+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – VENDETTA BOOSTER BOX (24 sobres) – Inglés @ Manavortex 89.90 €
+2026-12-21T09:46:34+00:00 [INFO] Passe terminée : 9 alerte(s) — {'rss': {'vus': 32, 'nouveaux': 32}, 'shopify': {'variantes_vues': 4785, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 18, 'nouveaux': 18}}
