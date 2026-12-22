@@ -688,3 +688,15 @@
 2026-12-22T16:06:47+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – VENDETTA BOOSTER BOX (24 sobres) – Inglés @ Manavortex 89.90 €
 2026-12-22T16:06:47+00:00 [INFO] stocktcg : au-dessus du max (30 €), ignoré — Riftbound: Vendetta Showdown Decks – Zed vs Shen – Inglés @ Next Dice 34.95 €
 2026-12-22T16:06:47+00:00 [INFO] Passe terminée : 17 alerte(s) — {'rss': {'vus': 9, 'nouveaux': 9}, 'shopify': {'variantes_vues': 4792, 'alertes': 14, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
+2026-12-22T21:27:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Dominio Delta @ UNSOBREMAS 39.95 €
+2026-12-22T21:27:14+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ GranCards 154.95 €
+2026-12-22T21:27:14+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Ninja Spinner @ GranCards 74.95 €
+2026-12-22T21:27:14+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Pokemon Card 151 @ GranCards 387.95 €
+2026-12-22T21:27:14+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres VSTAR Universe @ GranCards 227.95 €
+2026-12-22T21:27:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 30th Celebration Poster Collection @ Darizard9 35.99 €
+2026-12-22T21:27:15+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — 30th Celebration Booster Box Japonés @ Friki de Nacimiento 154.90 €
+2026-12-22T21:27:15+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Caja de 24 Sobres OP18 The Dominance of God - Booster Box One Piece Card Game Inglés @ KUROMA Store 134.90 €
+2026-12-22T21:27:15+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG ST-37 – Starter Deck The Desert Princess and the Pirates @ Totem Comics 18.95 €
+2026-12-22T21:27:15+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG ST-38 – Starter Deck Baroque Works @ Totem Comics 18.95 €
+2026-12-22T21:27:16+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: Radiance Booster Display. (6=Case) @ Only Cards 90.75 €
+2026-12-22T21:27:16+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 8, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4792, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
