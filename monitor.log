@@ -639,3 +639,14 @@
 2026-12-21T19:33:29+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box Riftbound Vendetta - Inglés - League of Legends @ Tsuki Center 129.95 €
 2026-12-21T19:33:29+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound League of Legends - Origins Booster Box (EN & FR) Francés @ JJCollection 105.00 €
 2026-12-21T19:33:29+00:00 [INFO] Passe terminée : 12 alerte(s) — {'rss': {'vus': 12, 'nouveaux': 12}, 'shopify': {'variantes_vues': 4779, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 19, 'nouveaux': 19}}
+2026-12-22T01:51:53+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Celebración 30.º Aniversario @ The Poke Shop 12.95 €
+2026-12-22T01:51:55+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon First Partner 30 Aniversario Vol.3 | Chino @ TCG Level 14.90 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Pokemon TCG - Mega Evolution - Ascended Heroes - Booster Bundle Inglés @ PBCards 83.95 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — COLECCIÓN ULTRAPREMIUM 30 ANIVERSARIO - Español (UMBREON) @ CardsLabo 420.00 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Delta Reign ETB Inglés @ La Casa de Kartus 89.95 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (80 €), ignoré — 30th Celebration ETB Inglés @ La Casa de Kartus 149.95 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Pitch Black ETB Inglés – Elite Trainer Box Pokémon Mega Evolution @ La Casa de Kartus 84.95 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game OP-18 The Dominance of God Booster Box Inglés (24 Sobres) Original Se @ LavaLoot TCG 184.99 €
+2026-12-22T01:51:55+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game Premium Card Collection Live Action Edition Vol.2 – Straw Hat Crew (EN @ Krucis Games 29.95 €
+2026-12-22T01:51:55+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box Riftbound Vendetta - Inglés - League of Legends @ Tsuki Center 129.95 €
+2026-12-22T01:51:55+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 2, 'nouveaux': 1}, 'shopify': {'variantes_vues': 4777, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
