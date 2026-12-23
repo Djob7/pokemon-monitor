@@ -704,3 +704,18 @@
 2026-12-23T01:41:05+00:00 [INFO] stocktcg : au-dessus du max (90 €), ignoré — Llamas Obsidianas ETB Español @ Flashstore 209.90 €
 2026-12-23T01:41:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : OP-13 Booster Box One Piece. @ AUGE.TCG 115.00 €
 2026-12-23T01:41:06+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 8, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4791, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
+2026-12-23T07:54:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección tech sticker Celebración 30.º Aniversario (Alolan Exeggutor) @ SunnyStore 29.90 €
+2026-12-23T07:54:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Póster) @ Darizard9 35.99 €
+2026-12-23T07:54:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Lata Mega Moonlit (Mega Clefable ex) @ Pokebaul 33.00 €
+2026-12-23T07:54:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio (WC 2025 Jose Cruz Dragapult) @ Freak Corp 19.95 €
+2026-12-23T07:54:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio (WC 2025 Liao Fu Guan Joltdengo) @ Freak Corp 19.95 €
+2026-12-23T07:54:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio (WC 2025 Yuya Okita Raging Bolt) @ Freak Corp 19.95 €
+2026-12-23T07:54:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio (World Championships 2025 (Riley McKay)) @ Freak Corp 19.95 €
+2026-12-23T07:54:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Dominio Delta @ Elite Store TCG 179.95 €
+2026-12-23T07:54:07+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-23T07:54:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebración 30.º Aniversario Colección con Figura Mewtwo @ DRIM 49.99 €
+2026-12-23T07:54:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebración 30.º Aniversario Colección con Figura Mew @ DRIM 49.99 €
+2026-12-23T07:54:08+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Pokémon TCG – Celebración 30.º Aniversario – Colección Premium Ditto Español @ OZ Juegos 74.95 €
+2026-12-23T07:54:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebración 30.º Aniversario Colección con Figura Mewtwo @ DRIM 49.99 €
+2026-12-23T07:54:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ONE PIECE CARD GAME Premium Card Collection – Best Selection VOL. 5 @ Manavortex 24.90 €
+2026-12-23T07:54:09+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 9, 'nouveaux': 8}, 'shopify': {'variantes_vues': 4791, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
