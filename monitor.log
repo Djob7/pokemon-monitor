@@ -719,3 +719,17 @@
 2026-12-23T07:54:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebración 30.º Aniversario Colección con Figura Mewtwo @ DRIM 49.99 €
 2026-12-23T07:54:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ONE PIECE CARD GAME Premium Card Collection – Best Selection VOL. 5 @ Manavortex 24.90 €
 2026-12-23T07:54:09+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 9, 'nouveaux': 8}, 'shopify': {'variantes_vues': 4791, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-23T15:37:51+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ 1001tcg 169.90 €
+2026-12-23T15:37:51+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Aura Seeker @ Three Stones Games 4.00 €
+2026-12-23T15:37:51+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Dominio Delta @ Reino de Cartas 189.89 €
+2026-12-23T15:37:53+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Pokémon Gem Pack Vol.2 | Chino @ TCG Level 68.90 €
+2026-12-23T15:37:54+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Double Pack [DP13] OP18 The Dominance of God @ Pokemillon 16.90 €
+2026-12-23T15:37:54+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Pokémon Gem Pack Vol.2 - Chino @ TCG Level 68.90 €
+2026-12-23T15:37:54+00:00 [INFO] stocktcg : au-dessus du max (165 €), ignoré — Pokémon Dominio Delta Booster Box Español @ Reza TCG 184.95 €
+2026-12-23T15:37:54+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Pokémon Dominio Delta ETB Español @ Reza TCG 64.95 €
+2026-12-23T15:37:54+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — OP - One Piece Card Game ST-38 Starter Deck Baroque Works- EN @ Minas de Moria 18.00 €
+2026-12-23T15:37:54+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP - One Piece Card Game Booster Display OP-18 (24 Packs) - EN @ Minas de Moria 140.00 €
+2026-12-23T15:37:54+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP17 The World’s Strongest Warriors – Booster Box – One Piece TCG @ Monarka TCG 179.95 €
+2026-12-23T15:37:54+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – LEGACY BOOSTER BOX (24 sobres) – Inglés [RESERVA] @ Manavortex 119.90 €
+2026-12-23T15:37:55+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – RADIANCE BOOSTER BOX @ Manavortex 74.90 €
+2026-12-23T15:37:55+00:00 [INFO] Passe terminée : 5 alerte(s) — {'rss': {'vus': 3, 'nouveaux': 3}, 'shopify': {'variantes_vues': 4791, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 18, 'nouveaux': 18}}
