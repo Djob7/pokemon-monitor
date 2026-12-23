@@ -700,3 +700,7 @@
 2026-12-22T21:27:15+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece TCG ST-38 – Starter Deck Baroque Works @ Totem Comics 18.95 €
 2026-12-22T21:27:16+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: Radiance Booster Display. (6=Case) @ Only Cards 90.75 €
 2026-12-22T21:27:16+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 8, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4792, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
+2026-12-23T01:41:05+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-23T01:41:05+00:00 [INFO] stocktcg : au-dessus du max (90 €), ignoré — Llamas Obsidianas ETB Español @ Flashstore 209.90 €
+2026-12-23T01:41:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : OP-13 Booster Box One Piece. @ AUGE.TCG 115.00 €
+2026-12-23T01:41:06+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 8, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4791, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
