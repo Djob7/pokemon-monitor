@@ -2274,6 +2274,66 @@
       "product": "Caja de sobres Dominio Delta",
       "store": "Reino de Cartas",
       "price": 189.89
+    },
+    "https://avisostcg.es/pokemon/rivales-predestinados/rivales-predestinados-etb/#aviso-20261223-221417-rivales-predestinados-etb-toprocketshop-available-en": {
+      "ts": "2026-12-24T01:15:08+00:00",
+      "product": "Elite Trainer Box Rivales Predestinados",
+      "store": "Todo Rocket Shop",
+      "price": 149.9
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-collection-box-carpeta/#aviso-20261223-221250-celebracion-30-aniversario-collection-box-carpeta-darizard9-available-en": {
+      "ts": "2026-12-24T01:15:08+00:00",
+      "product": "Caja colección Celebración 30.º Aniversario (Carpeta)",
+      "store": "Darizard9",
+      "price": 69.99
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-collection-box-mewtwo/#aviso-20261223-221244-celebracion-30-aniversario-collection-box-mewtwo-el-bazar-tcg-available": {
+      "ts": "2026-12-24T01:15:08+00:00",
+      "product": "Caja colección figura Celebración 30.º Aniversario (Mewtwo)",
+      "store": "ElBazarTCG",
+      "price": 49.99
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-collection-box-ditto/#aviso-20261223-221149-celebracion-30-aniversario-collection-box-ditto-poke-alhambra-available": {
+      "ts": "2026-12-24T01:15:08+00:00",
+      "product": "Caja colección premium Celebración 30.º Aniversario",
+      "store": "PokeAlhambra",
+      "price": 85.0
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-collection-box-ditto/#aviso-20261223-221149-celebracion-30-aniversario-collection-box-ditto-poke-alhambra-available-en": {
+      "ts": "2026-12-24T01:15:08+00:00",
+      "product": "Caja colección premium Celebración 30.º Aniversario",
+      "store": "PokeAlhambra",
+      "price": 110.0
+    },
+    "https://avisostcg.es/pokemon/productos/collection-box-first-partner-illustration-serie-3/#aviso-20261223-221149-collection-box-first-partner-illustration-serie-3-poke-alhambra-available": {
+      "ts": "2026-12-24T01:15:08+00:00",
+      "product": "Caja colección (First Partner Illustration Serie 3)",
+      "store": "PokeAlhambra",
+      "price": 24.9
+    },
+    "https://avisostcg.es/pokemon/productos/league-battle-deck-mega-lucario-ex/#aviso-20261223-181403-league-battle-deck-mega-lucario-ex-poke-alhambra-price-drop": {
+      "ts": "2026-12-24T01:15:09+00:00",
+      "product": "Mazo de inicio de liga (Mega Lucario ex)",
+      "store": "PokeAlhambra",
+      "price": 20.0
+    },
+    "https://avisostcg.es/pokemon/caos-creciente/caos-creciente-booster-bundle/#aviso-20261223-181015-caos-creciente-booster-bundle-poke-alhambra-price-drop-en": {
+      "ts": "2026-12-24T01:15:09+00:00",
+      "product": "Booster Bundle Caos Creciente",
+      "store": "PokeAlhambra",
+      "price": 42.0
+    },
+    "https://avisostcg.es/pokemon/the-glory-of-team-rocket-japones/the-glory-of-team-rocket-japones-booster-box/#aviso-20261223-174529-the-glory-of-team-rocket-japones-booster-box-lacasadekartus-available-jp": {
+      "ts": "2026-12-24T01:15:09+00:00",
+      "product": "Caja de sobres The Glory of Team Rocket",
+      "store": "La Casa de Kartus",
+      "price": 199.95
+    },
+    "https://avisostcg.es/pokemon/aura-seeker-japones/aura-seeker-japones-booster-box/#aviso-20261223-172000-aura-seeker-japones-booster-box-universe-tcg-available-jp": {
+      "ts": "2026-12-24T01:15:09+00:00",
+      "product": "Caja de sobres Aura Seeker",
+      "store": "Universe TCG",
+      "price": 120.0
     }
   },
   "shopify_seen": {
@@ -34580,5 +34640,5 @@
     "Pokémon",
     "Riftbound"
   ],
-  "last_run": "2026-12-23T20:54:26+00:00"
+  "last_run": "2026-12-24T01:15:12+00:00"
 }
