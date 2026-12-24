@@ -844,3 +844,18 @@
 2026-12-24T15:06:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – VENDETTA BOOSTER BOX (24 sobres) – Inglés @ Manavortex 89.90 €
 2026-12-24T15:06:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : RIFTBOUND: LEAGUE OF LEGENDS TCG – RADIANCE BOOSTER BOX @ Manavortex 74.90 €
 2026-12-24T15:06:07+00:00 [INFO] Passe terminée : 7 alerte(s) — {'rss': {'vus': 14, 'nouveaux': 4}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 15, 'nouveaux': 15}}
+2026-12-24T20:38:09+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Abyss Eye @ GranCards 69.95 €
+2026-12-24T20:38:09+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Battle Partners @ GranCards 84.95 €
+2026-12-24T20:38:09+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Brave @ GranCards 74.95 €
+2026-12-24T20:38:09+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Symphonia @ GranCards 69.95 €
+2026-12-24T20:38:09+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Elite Trainer Box Dominio Delta @ KUROMA Store 68.90 €
+2026-12-24T20:38:09+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres High Class Pack: MEGA Dream ex @ GranCards 103.95 €
+2026-12-24T20:38:10+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-24T20:38:11+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja Colección con Figura Mew Celebración 30 Aniversario - Español @ Cartadia 59.90 €
+2026-12-24T20:38:11+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Riftbound: Radiance Showdown Deck Evelynn vs Seraphine @ Cartadia 24.90 €
+2026-12-24T20:38:11+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner 30 Aniversario - Johto | Japonés @ Dittomatica 20.90 €
+2026-12-24T20:38:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : First Partner 30 Aniversario - Kanto | Japonés @ Dittomatica 22.90 €
+2026-12-24T20:38:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokemon TCG: Valentine’s Box Español @ Flashstore 64.90 €
+2026-12-24T20:38:12+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — 30 Aniversario Premium Collection Ditto Español @ Friki de Nacimiento 84.90 €
+2026-12-24T20:38:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : (PREVENTA) Pokémon - Booster Box Nihil Zero (JPN) @ GranCards 69.95 €
+2026-12-24T20:38:12+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 6}, 'shopify': {'variantes_vues': 4807, 'alertes': 4, 'boutiques': 15}, 'stocktcg': {'vus': 9, 'nouveaux': 9}}
