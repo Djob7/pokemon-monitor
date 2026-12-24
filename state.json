@@ -2334,6 +2334,30 @@
       "product": "Caja de sobres Aura Seeker",
       "store": "Universe TCG",
       "price": 120.0
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-collection-box-night/#aviso-20261224-092642-celebracion-30-aniversario-collection-box-night-elite-store-tcg-price-drop": {
+      "ts": "2026-12-24T15:06:05+00:00",
+      "product": "Caja colección ultra premium Celebración 30.º Aniversario (Night)",
+      "store": "Elite Store TCG",
+      "price": 349.95
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-collection-box-alolan-exeggutor/#aviso-20261224-084448-celebracion-30-aniversario-collection-box-alolan-exeggutor-poke-alhambra-available-surtido": {
+      "ts": "2026-12-24T15:06:05+00:00",
+      "product": "Caja colección tech sticker Celebración 30.º Aniversario (Alolan Exeggutor)",
+      "store": "PokeAlhambra",
+      "price": 30.0
+    },
+    "https://avisostcg.es/pokemon/productos/collection-box-crafter-s-meowth-ex/#aviso-20261224-084024-collection-box-crafter-s-meowth-ex-odissey-games-available": {
+      "ts": "2026-12-24T15:06:06+00:00",
+      "product": "Crafter's Meowth ex (Meowth ex)",
+      "store": "Odissey Games",
+      "price": 14.99
+    },
+    "https://avisostcg.es/pokemon/flowing-fists/flowing-fists-etb/#aviso-20261224-084001-flowing-fists-etb-monarka-tcg-preorder-open": {
+      "ts": "2026-12-24T15:06:06+00:00",
+      "product": "Elite Trainer Box Puños Fluidos",
+      "store": "Monarka TCG",
+      "price": 68.95
     }
   },
   "shopify_seen": {
@@ -34676,5 +34700,5 @@
     "Pokémon",
     "Riftbound"
   ],
-  "last_run": "2026-12-24T07:31:20+00:00"
+  "last_run": "2026-12-24T15:06:07+00:00"
 }
