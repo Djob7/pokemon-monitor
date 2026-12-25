@@ -864,3 +864,31 @@
 2026-12-25T00:49:12+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — 30 Aniversario Premium Collection Ditto Español @ Friki de Nacimiento 84.90 €
 2026-12-25T00:49:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : (PREVENTA) Pokémon - Booster Box Nihil Zero (JPN) @ GranCards 69.95 €
 2026-12-25T00:49:12+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4807, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 9, 'nouveaux': 9}}
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ GranCards 154.95 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Brave @ GranCards 74.95 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Symphonia @ GranCards 69.95 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Nihil Zero @ GranCards 69.95 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Aura Seeker @ GranCards 2.25 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ GranCards 2.25 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ Lava Loot TCG 169.99 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Paradigm Trigger @ Metamorph Center 185.95 €
+2026-12-25T07:14:07+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Violet ex @ Metamorph Center 89.95 €
+2026-12-25T07:14:07+00:00 [WARN] Shopify TheBoosterBox p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify TCG Level p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify TopRocketShop p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Otakuya p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Dittomatica p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify AllInTCG p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Tier Kards p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Darizard9 p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify True Trainer p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Kadoplay p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify CardZone p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify FactoryCardsTCG p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify SunnyStore p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Cartadia p1 : HTTP 403
+2026-12-25T07:14:07+00:00 [WARN] Shopify Pokemillon p1 : HTTP 403
+2026-12-25T07:14:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokemon TCG: Valentine’s Box Español @ Flashstore 64.90 €
+2026-12-25T07:14:08+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — 30 Aniversario Premium Collection Ditto Español @ Friki de Nacimiento 84.90 €
+2026-12-25T07:14:08+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
+2026-12-25T07:14:08+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 9}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}

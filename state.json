@@ -2394,6 +2394,60 @@
       "product": "Caja de sobres High Class Pack: MEGA Dream ex",
       "store": "GranCards",
       "price": 103.95
+    },
+    "https://avisostcg.es/pokemon/mega-expansion-30th-celebration-japones/mega-expansion-30th-celebration-japones-booster-box/#aviso-20261224-183851-mega-expansion-30th-celebration-japones-booster-box-grancards-available-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres MEGA Expansion 30th Celebration",
+      "store": "GranCards",
+      "price": 154.95
+    },
+    "https://avisostcg.es/pokemon/mega-brave-japones/mega-brave-japones-booster-box/#aviso-20261224-170252-mega-brave-japones-booster-box-grancards-preorder-open-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres Mega Brave",
+      "store": "GranCards",
+      "price": 74.95
+    },
+    "https://avisostcg.es/pokemon/mega-symphonia-japones/mega-symphonia-japones-booster-box/#aviso-20261224-170252-mega-symphonia-japones-booster-box-grancards-preorder-open-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres Mega Symphonia",
+      "store": "GranCards",
+      "price": 69.95
+    },
+    "https://avisostcg.es/pokemon/nihil-zero-japones/nihil-zero-japones-booster-box/#aviso-20261224-170252-nihil-zero-japones-booster-box-grancards-preorder-open-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres Nihil Zero",
+      "store": "GranCards",
+      "price": 69.95
+    },
+    "https://avisostcg.es/pokemon/aura-seeker-japones/aura-seeker-japones-booster-pack/#aviso-20261224-170001-aura-seeker-japones-booster-pack-grancards-available-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Sobre Aura Seeker",
+      "store": "GranCards",
+      "price": 2.25
+    },
+    "https://avisostcg.es/pokemon/storm-emeralda-japones/storm-emeralda-japones-booster-pack/#aviso-20261224-165654-storm-emeralda-japones-booster-pack-grancards-price-drop-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Sobre Storm Emeralda",
+      "store": "GranCards",
+      "price": 2.25
+    },
+    "https://avisostcg.es/pokemon/mega-expansion-30th-celebration-japones/mega-expansion-30th-celebration-japones-booster-box/#aviso-20261224-162948-mega-expansion-30th-celebration-japones-booster-box-lavaloottcg-price-drop-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres MEGA Expansion 30th Celebration",
+      "store": "Lava Loot TCG",
+      "price": 169.99
+    },
+    "https://avisostcg.es/pokemon/paradigm-trigger-japones/paradigm-trigger-japones-booster-box/#aviso-20261224-154756-paradigm-trigger-japones-booster-box-metamorph-center-available-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres Paradigm Trigger",
+      "store": "Metamorph Center",
+      "price": 185.95
+    },
+    "https://avisostcg.es/pokemon/violet-ex-japones/violet-ex-japones-booster-box/#aviso-20261224-154756-violet-ex-japones-booster-box-metamorph-center-available-jp": {
+      "ts": "2026-12-25T07:14:07+00:00",
+      "product": "Caja de sobres Violet ex",
+      "store": "Metamorph Center",
+      "price": 89.95
     }
   },
   "shopify_seen": {
@@ -34868,5 +34922,5 @@
     "Pokémon",
     "Riftbound"
   ],
-  "last_run": "2026-12-25T00:49:12+00:00"
+  "last_run": "2026-12-25T07:14:08+00:00"
 }
