@@ -916,3 +916,23 @@
 2026-12-25T14:54:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 30 Aniversario Blister 2 sobres Español @ Friki de Nacimiento 23.90 €
 2026-12-25T14:54:13+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
 2026-12-25T14:54:14+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 17, 'nouveaux': 2}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-25T20:27:53+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Mega Symphonia @ La Bóveda Friki 2.95 €
+2026-12-25T20:27:53+00:00 [WARN] Shopify SunnyStore p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Otakuya p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify TopRocketShop p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Darizard9 p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify TCG Level p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify TheBoosterBox p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Tier Kards p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify AllInTCG p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Dittomatica p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Kadoplay p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify True Trainer p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify FactoryCardsTCG p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Cartadia p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify CardZone p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [WARN] Shopify Pokemillon p1 : HTTP 403
+2026-12-25T20:27:53+00:00 [INFO] stocktcg : au-dessus du max (100 €), ignoré — Super Premium Collection Prismatic Evolutions y Evoluciones Prismáticas Inglés @ Kame House Cards 259.00 €
+2026-12-25T20:27:53+00:00 [INFO] stocktcg : au-dessus du max (165 €), ignoré — Pokemon TCG Delta Reign Booster box 36 Display Inglés @ Dynos 198.46 €
+2026-12-25T20:27:53+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
+2026-12-25T20:27:53+00:00 [INFO] Passe terminée : 0 alerte(s) — {'rss': {'vus': 17, 'nouveaux': 1}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}

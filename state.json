@@ -2460,6 +2460,12 @@
       "product": "Caja de sobres Storm Emeralda",
       "store": "TCG Level",
       "price": 65.9
+    },
+    "https://avisostcg.es/pokemon/mega-symphonia-japones/mega-symphonia-japones-booster-pack/#aviso-20261225-160903-mega-symphonia-japones-booster-pack-la-boveda-friki-price-drop-jp": {
+      "ts": "2026-12-25T20:27:53+00:00",
+      "product": "Sobre Mega Symphonia",
+      "store": "La Bóveda Friki",
+      "price": 2.95
     }
   },
   "shopify_seen": {
@@ -34934,5 +34940,5 @@
     "Pokémon",
     "Riftbound"
   ],
-  "last_run": "2026-12-25T14:54:13+00:00"
+  "last_run": "2026-12-25T20:27:53+00:00"
 }
