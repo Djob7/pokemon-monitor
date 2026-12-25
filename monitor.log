@@ -859,3 +859,8 @@
 2026-12-24T20:38:12+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — 30 Aniversario Premium Collection Ditto Español @ Friki de Nacimiento 84.90 €
 2026-12-24T20:38:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : (PREVENTA) Pokémon - Booster Box Nihil Zero (JPN) @ GranCards 69.95 €
 2026-12-24T20:38:12+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 6}, 'shopify': {'variantes_vues': 4807, 'alertes': 4, 'boutiques': 15}, 'stocktcg': {'vus': 9, 'nouveaux': 9}}
+2026-12-25T00:49:11+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-25T00:49:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokemon TCG: Valentine’s Box Español @ Flashstore 64.90 €
+2026-12-25T00:49:12+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — 30 Aniversario Premium Collection Ditto Español @ Friki de Nacimiento 84.90 €
+2026-12-25T00:49:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : (PREVENTA) Pokémon - Booster Box Nihil Zero (JPN) @ GranCards 69.95 €
+2026-12-25T00:49:12+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4807, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 9, 'nouveaux': 9}}
