@@ -2448,6 +2448,18 @@
       "product": "Caja de sobres Violet ex",
       "store": "Metamorph Center",
       "price": 89.95
+    },
+    "https://avisostcg.es/pokemon/aura-seeker-japones/aura-seeker-japones-booster-box/#aviso-20261225-101335-aura-seeker-japones-booster-box-tcg-level-price-drop-jp": {
+      "ts": "2026-12-25T14:54:12+00:00",
+      "product": "Caja de sobres Aura Seeker",
+      "store": "TCG Level",
+      "price": 65.9
+    },
+    "https://avisostcg.es/pokemon/storm-emeralda-japones/storm-emeralda-japones-booster-box/#aviso-20261225-101335-storm-emeralda-japones-booster-box-tcg-level-price-drop-jp": {
+      "ts": "2026-12-25T14:54:12+00:00",
+      "product": "Caja de sobres Storm Emeralda",
+      "store": "TCG Level",
+      "price": 65.9
     }
   },
   "shopify_seen": {
@@ -34922,5 +34934,5 @@
     "Pokémon",
     "Riftbound"
   ],
-  "last_run": "2026-12-25T07:14:08+00:00"
+  "last_run": "2026-12-25T14:54:13+00:00"
 }

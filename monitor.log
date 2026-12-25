@@ -892,3 +892,27 @@
 2026-12-25T07:14:08+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — 30 Aniversario Premium Collection Ditto Español @ Friki de Nacimiento 84.90 €
 2026-12-25T07:14:08+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
 2026-12-25T07:14:08+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 9}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-25T14:54:12+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ TCG Level 65.90 €
+2026-12-25T14:54:12+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ TCG Level 65.90 €
+2026-12-25T14:54:12+00:00 [WARN] Shopify TCG Level p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Otakuya p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Tier Kards p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify SunnyStore p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify AllInTCG p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Darizard9 p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify TheBoosterBox p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify TopRocketShop p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Cartadia p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Dittomatica p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify True Trainer p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Kadoplay p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify CardZone p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify FactoryCardsTCG p1 : HTTP 403
+2026-12-25T14:54:12+00:00 [WARN] Shopify Pokemillon p1 : HTTP 403
+2026-12-25T14:54:13+00:00 [INFO] stocktcg : au-dessus du max (80 €), ignoré — Pokémon 30 Aniversario · Caja de Entrenador Élite ETB Español @ NORAKU 84.90 €
+2026-12-25T14:54:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Pokémon 30 Aniversario Celebraciones - Chino @ TCG Level 81.90 €
+2026-12-25T14:54:13+00:00 [INFO] stocktcg : au-dessus du max (90 €), ignoré — Heroes Ascendentes ETB Español @ Friki de Nacimiento 129.90 €
+2026-12-25T14:54:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caos Creciente ETB Español @ Friki de Nacimiento 64.90 €
+2026-12-25T14:54:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 30 Aniversario Blister 2 sobres Español @ Friki de Nacimiento 23.90 €
+2026-12-25T14:54:13+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
+2026-12-25T14:54:14+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 17, 'nouveaux': 2}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
