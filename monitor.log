@@ -942,3 +942,25 @@
 2026-12-26T00:30:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Trading Card Game – Display 24 Boosters OP-18 THE DOMINANCE OF GOD – JP @ JM Cards 124.90 €
 2026-12-26T00:30:14+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
 2026-12-26T00:30:14+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 14, 'nouveaux': 1}, 'shopify': {'variantes_vues': 4797, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
+2026-12-26T06:34:50+00:00 [WARN] Shopify TCG Level p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify TheBoosterBox p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Darizard9 p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify SunnyStore p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Dittomatica p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify AllInTCG p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify TopRocketShop p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Otakuya p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Tier Kards p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Cartadia p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Kadoplay p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify CardZone p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify FactoryCardsTCG p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify Pokemillon p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [WARN] Shopify True Trainer p1 : HTTP 403
+2026-12-26T06:34:50+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG 30 Aniversario Tech Sticker Collection Inglés Surtido @ DRIM 24.99 €
+2026-12-26T06:34:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja First Partner Colección Ilustración Primer Compañero Pokémon @ Compis TCG 44.99 €
+2026-12-26T06:34:51+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Caja Colección Premium Ditto Pokemon Celebración 30 Aniversario @ Compis TCG 89.99 €
+2026-12-26T06:34:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Perfect Order Pokémon @ Compis TCG 39.99 €
+2026-12-26T06:34:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box eb05 - Heroines Vol.2 (CH) @ ElBazarTCG 79.99 €
+2026-12-26T06:34:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Trading Card Game – Display 24 Boosters OP-18 THE DOMINANCE OF GOD – JP @ JM Cards 124.90 €
+2026-12-26T06:34:51+00:00 [INFO] Passe terminée : 5 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 0}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
