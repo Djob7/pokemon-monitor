@@ -936,3 +936,9 @@
 2026-12-25T20:27:53+00:00 [INFO] stocktcg : au-dessus du max (165 €), ignoré — Pokemon TCG Delta Reign Booster box 36 Display Inglés @ Dynos 198.46 €
 2026-12-25T20:27:53+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
 2026-12-25T20:27:53+00:00 [INFO] Passe terminée : 0 alerte(s) — {'rss': {'vus': 17, 'nouveaux': 1}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 10, 'nouveaux': 10}}
+2026-12-26T00:30:12+00:00 [INFO] RSS : au-dessus du max (44 €), ignoré — Caja colección Grafaiai ex @ Fantasía Personajes 45.95 €
+2026-12-26T00:30:13+00:00 [INFO] stocktcg : au-dessus du max (300 €), ignoré — Pokémon – Collection Ultra Premium ME05.5 30ème Anniversaire Noctali 30 Ans – FR @ JM Cards 649.90 €
+2026-12-26T00:30:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box eb05 - Heroines Vol.2 (CH) @ ElBazarTCG 79.99 €
+2026-12-26T00:30:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Trading Card Game – Display 24 Boosters OP-18 THE DOMINANCE OF GOD – JP @ JM Cards 124.90 €
+2026-12-26T00:30:14+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound – Legacy Sealed Case (6 Booster boxes) @ Homelands 720.00 €
+2026-12-26T00:30:14+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 14, 'nouveaux': 1}, 'shopify': {'variantes_vues': 4797, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
