@@ -1028,3 +1028,14 @@
 2026-12-27T01:46:12+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Booster Box One Piece OP-18 The Dominance of God - Japonés @ TCG Level 86.90 €
 2026-12-27T01:46:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : OP18 Booster Box – The Dominance of God EN (copia) @ Versus TCG 125.00 €
 2026-12-27T01:46:12+00:00 [INFO] Passe terminée : 8 alerte(s) — {'rss': {'vus': 11, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4794, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
+2026-12-27T07:51:55+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Symphonia @ La Bóveda Friki 71.90 €
+2026-12-27T07:51:55+00:00 [INFO] RSS : au-dessus du max (115 €), ignoré — Caja colección Special Box Collections (Hiroshima, Pokémon Center) @ La Casa de Kartus 139.95 €
+2026-12-27T07:51:55+00:00 [INFO] RSS : au-dessus du max (115 €), ignoré — Caja colección especial Special Box Collections (Pokémon Center) @ La Casa de Kartus 119.95 €
+2026-12-27T07:51:55+00:00 [INFO] RSS : au-dessus du max (115 €), ignoré — Caja colección Special Box Collections (Tohoku, Pokémon Center) @ La Casa de Kartus 119.95 €
+2026-12-27T07:51:55+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-27T07:51:56+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — 30 Aniversario Colección con Figura Mewtwo @ BimbaCards 64.90 €
+2026-12-27T07:51:56+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — 30 Aniversario Colección con Figura Mew @ BimbaCards 64.90 €
+2026-12-27T07:51:56+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebración 30.º Aniversario Colección con Figura Mewtwo @ DRIM 49.99 €
+2026-12-27T07:51:57+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG Celebración 30.º Aniversario Colección con Figura Mew @ DRIM 49.99 €
+2026-12-27T07:51:57+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Booster Box One Piece OP-18 The Dominance of God - Japonés @ TCG Level 86.90 €
+2026-12-27T07:51:57+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 4, 'nouveaux': 4}, 'shopify': {'variantes_vues': 4794, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
