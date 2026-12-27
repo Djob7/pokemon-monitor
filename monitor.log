@@ -1018,3 +1018,13 @@
 2026-12-26T22:21:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box (IB-08) EN – One Piece Card Game (copia) @ Versus TCG 32.50 €
 2026-12-26T22:21:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box (IB-09) EN – One Piece Card Game @ Versus TCG 32.50 €
 2026-12-26T22:21:21+00:00 [INFO] Passe terminée : 11 alerte(s) — {'rss': {'vus': 11, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4796, 'alertes': 3, 'boutiques': 15}, 'stocktcg': {'vus': 15, 'nouveaux': 15}}
+2026-12-27T01:46:08+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-27T01:46:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Mega Dream ex | Japonés @ TCG Level 107.90 €
+2026-12-27T01:46:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : COLECCIÓN ARTISTA DE BARAJAS JCC POKÉMON MEOWTH EX 2026 @ Hipergol 15.99 €
+2026-12-27T01:46:09+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Mega Dream ex - Japonés @ TCG Level 107.90 €
+2026-12-27T01:46:10+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ETB Chaos Rising - Caos Creciente Español @ Pokemillon 69.90 €
+2026-12-27T01:46:10+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon Day 2026 Collection (30 Aniversario) Inglés @ Pokemillon 49.90 €
+2026-12-27T01:46:11+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Pokémon M7 Aura Seeker (Hadou Seeker) – Booster Box Japonés (30 sobres) @ LavaLoot TCG 64.99 €
+2026-12-27T01:46:12+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Booster Box One Piece OP-18 The Dominance of God - Japonés @ TCG Level 86.90 €
+2026-12-27T01:46:12+00:00 [INFO] ALERTE Discord envoyée [#restocks] : OP18 Booster Box – The Dominance of God EN (copia) @ Versus TCG 125.00 €
+2026-12-27T01:46:12+00:00 [INFO] Passe terminée : 8 alerte(s) — {'rss': {'vus': 11, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4794, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
