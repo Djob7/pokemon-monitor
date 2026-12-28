@@ -1093,3 +1093,45 @@
 2026-12-28T03:00:32+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Caja de 24 sobres OP-17 Booster Box Display One Piece @ CardCenter 187.90 €
 2026-12-28T03:00:32+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box Unleashed - Inglés - RIFTBOUND @ Tsuki Center 149.95 €
 2026-12-28T03:00:32+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 4, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4800, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
+2026-12-28T11:13:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Houndstone ex @ CardZone 35.95 €
+2026-12-28T11:13:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Mini lata Celebración 30.º Aniversario (Display 10 mini latas) @ KUROMA Store 164.90 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : au-dessus du max (90 €), ignoré — Elite Trainer Box Rivales Predestinados @ Area 151 125.99 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Ancient Roar @ La Boutique del Sobre 3.50 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ La Boutique del Sobre 69.90 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Black Bolt @ La Boutique del Sobre 10.90 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre White Flare @ La Boutique del Sobre 10.50 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Wild Force @ La Boutique del Sobre 3.90 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Puños Fluidos @ La Casa de Kartus 184.95 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ ToyFinder 206.00 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Elite Trainer Box Dominio Delta @ Area 151 69.99 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mew) @ Area 151 64.99 €
+2026-12-28T11:13:20+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mewtwo) @ Area 151 64.99 €
+2026-12-28T11:13:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Puños Fluidos @ La Casa de Kartus 64.95 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : au-dessus du max (80 €), ignoré — Elite Trainer Box Celebración 30.º Aniversario @ Rare Hit 180.00 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Aura Seeker @ La Boutique del Sobre 2.90 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Clay Burst @ La Boutique del Sobre 99.90 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Mega Brave @ La Boutique del Sobre 84.90 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Stellar Miracle @ La Boutique del Sobre 3.90 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Mega Brave @ La Boutique del Sobre 2.90 €
+2026-12-28T11:13:21+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre MEGA Expansion 30th Celebration @ La Boutique del Sobre 9.90 €
+2026-12-28T11:13:21+00:00 [WARN] Shopify TCG Level p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify TheBoosterBox p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify SunnyStore p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Otakuya p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify TopRocketShop p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify AllInTCG p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Dittomatica p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Tier Kards p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify FactoryCardsTCG p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Darizard9 p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify True Trainer p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify CardZone p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Cartadia p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Kadoplay p1 : HTTP 403
+2026-12-28T11:13:21+00:00 [WARN] Shopify Pokemillon p1 : HTTP 403
+2026-12-28T11:13:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : POSTER COLLECTION 30TH CELEBRACIONES POKEMON Español @ SunnyStore 34.90 €
+2026-12-28T11:13:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : POKEMON EX BOX 30TH CELEBRACIONES Español @ SunnyStore 38.90 €
+2026-12-28T11:13:22+00:00 [INFO] stocktcg : au-dessus du max (100 €), ignoré — SUPER PREMIUM COLLECTION EVOLUCIONES PRISMÁTICAS SPC POKEMON Español @ SunnyStore 189.90 €
+2026-12-28T11:13:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box Vol. 10 «Shanks/Benn Beckman» – One Piece Card Game @ Manavortex 35.90 €
+2026-12-28T11:13:22+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — ST23 RED Shanks – Starter Deck – One Piece Card Game @ Manavortex 45.90 €
+2026-12-28T11:13:22+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 21, 'nouveaux': 21}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
