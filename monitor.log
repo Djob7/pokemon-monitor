@@ -1135,3 +1135,36 @@
 2026-12-28T11:13:22+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box Vol. 10 «Shanks/Benn Beckman» – One Piece Card Game @ Manavortex 35.90 €
 2026-12-28T11:13:22+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — ST23 RED Shanks – Starter Deck – One Piece Card Game @ Manavortex 45.90 €
 2026-12-28T11:13:22+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 21, 'nouveaux': 21}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
+2026-12-28T21:35:02+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección premium Celebración 30.º Aniversario @ Elite Store TCG 69.95 €
+2026-12-28T21:35:02+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ Ole Box 179.95 €
+2026-12-28T21:35:02+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Battle Partners @ La Bóveda Friki 94.90 €
+2026-12-28T21:35:02+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Puños Fluidos @ Padis Store 189.95 €
+2026-12-28T21:35:03+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Puños Fluidos @ Padis Store 34.99 €
+2026-12-28T21:35:03+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Puños Fluidos @ Padis Store 69.99 €
+2026-12-28T21:35:03+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Aura Seeker @ ToyFinder 3.00 €
+2026-12-28T21:35:03+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ ToyFinder 85.99 €
+2026-12-28T21:35:03+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Sylveon ex) @ BimbaCards 59.90 €
+2026-12-28T21:35:03+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Storm Emeralda @ Cardcosmos 3.97 €
+2026-12-28T21:35:04+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja First Partner Colección Ilustración Primer Compañero Serie 3 - Español "Embalaje dañado" @ CardZone 32.95 €
+2026-12-28T21:35:04+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Scene Box The Hobbit Magic the Gathering - Inglés "Embalaje dañado" @ CardZone 44.95 €
+2026-12-28T21:35:05+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Mega Box WWE 2026 Stadium - Topps @ CardZone 54.95 €
+2026-12-28T21:35:05+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Oscuridad Absoluta - Español @ CardZone 39.95 €
+2026-12-28T21:35:05+00:00 [INFO] ALERTE Discord envoyée [#restocks] : POKEMON EX BOX 30TH CELEBRACIONES (ESPAÑOL) @ SunnyStore 38.90 €
+2026-12-28T21:35:05+00:00 [INFO] ALERTE Discord envoyée [#restocks] : POSTER COLLECTION 30TH CELEBRACIONES POKEMON (ESPAÑOL) @ SunnyStore 34.90 €
+2026-12-28T21:35:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : PROTECTOR MAGNÉTICO METACRILATO POKEMON SUPER PREMIUM BOX @ SunnyStore 39.95 €
+2026-12-28T21:35:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : PROTECTOR MAGNÉTICO METACRILATO POKEMON BUNDLE DISPLAY @ SunnyStore 34.95 €
+2026-12-28T21:35:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Yu-Gi-Oh! TCG Glorious Victors Booster Display (24) Edición Inglés @ Otakuya 69.90 €
+2026-12-28T21:35:06+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Colección Premium Ditto @ Darizard9 69.99 €
+2026-12-28T21:35:07+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Topps Stadium Club Chrome UCL 25-26 Value Box | Tier Kards @ Tier Kards 55.00 €
+2026-12-28T21:35:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Dominio Delta Pokemon @ Compis TCG 39.99 €
+2026-12-28T21:35:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Mega Venusaur ex Premium Collection Español @ Kame House Cards 59.95 €
+2026-12-28T21:35:08+00:00 [INFO] stocktcg : au-dessus du max (40 €), ignoré — Poster Collection Pokémon Prismatic Evolutions y Evoluciones Prismáticas Español @ Kame House Cards 44.95 €
+2026-12-28T21:35:08+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Colección premium Zoroark de Hisui V‑ASTRO Pokémon @ Kame House Cards 69.95 €
+2026-12-28T21:35:08+00:00 [WARN] Discord #restocks : échec curl tentative 1/3 (HTTP 429)
+2026-12-28T21:35:13+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Cajas de colección ex Héroes Ascendentes y Ascended Heroes (Mega Feraligatr ex / Inglés ) @ Kame House Cards 59.95 €
+2026-12-28T21:35:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Cajas de colección ex Héroes Ascendentes y Ascended Heroes (Mega Meganium ex / Inglés ) @ Kame House Cards 59.95 €
+2026-12-28T21:35:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Inferno X Pokémon - Coreano @ TCG Level 57.90 €
+2026-12-28T21:35:14+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Booster Box Display (24 Sobres) Inglés EB-07 - One Piece Card Game @ AUGE.TCG 139.90 €
+2026-12-28T21:35:14+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Premium Extra Booster Display (12 Sobres) PEB-01 Inglés - One Piece Card Game @ Otakuya TCG 169.99 €
+2026-12-28T21:35:14+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends TCG – Legacy Booster Display @ La Charca TCG 125.00 €
+2026-12-28T21:35:14+00:00 [INFO] Passe terminée : 21 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4838, 'alertes': 11, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
