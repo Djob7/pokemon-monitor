@@ -1088,3 +1088,8 @@
 2026-12-27T23:19:01+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box IB-09 Vinsmoke Sanji y Charlotte Pudding - One Piece Card Game Inglés @ KUROMA Store 34.90 €
 2026-12-27T23:19:01+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box Unleashed - Inglés - RIFTBOUND @ Tsuki Center 149.95 €
 2026-12-27T23:19:02+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 4, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4800, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
+2026-12-28T03:00:32+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Pokémon TCG Destined Rivals ETB Inglés - Area151 @ Area151 139.00 €
+2026-12-28T03:00:32+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : Pokémon TCG Prismatic Evolutions ETB Inglés - Area151 @ Area151 139.00 €
+2026-12-28T03:00:32+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Caja de 24 sobres OP-17 Booster Box Display One Piece @ CardCenter 187.90 €
+2026-12-28T03:00:32+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box Unleashed - Inglés - RIFTBOUND @ Tsuki Center 149.95 €
+2026-12-28T03:00:32+00:00 [INFO] Passe terminée : 2 alerte(s) — {'rss': {'vus': 4, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4800, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
