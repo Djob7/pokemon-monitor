@@ -1185,3 +1185,15 @@
 2026-12-29T03:59:52+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Premium Extra Booster Display (12 Sobres) PEB-01 Inglés - One Piece Card Game @ Otakuya TCG 169.99 €
 2026-12-29T03:59:52+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends TCG – Legacy Booster Display @ La Charca TCG 125.00 €
 2026-12-29T03:59:52+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4839, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 20, 'nouveaux': 20}}
+2026-12-29T12:20:40+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres High Class Pack: MEGA Dream ex @ Otakuya 92.99 €
+2026-12-29T12:20:40+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Battle Partners @ La Casa de Kartus 99.95 €
+2026-12-29T12:20:40+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Aura Seeker @ The Booster Box 69.90 €
+2026-12-29T12:20:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : BOOSTER BOX AURA SEEKER M7 – JAPONÉS @ TopRocketShop 69.90 €
+2026-12-29T12:20:42+00:00 [INFO] ALERTE Discord envoyée [#restocks] : BOOSTER BOX STORM EMERALD M6 CON PLÁSTICO – JAPONÉS @ TopRocketShop 69.90 €
+2026-12-29T12:20:42+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Ascended Heroes Booster Bundle Inglés @ Friki de Nacimiento 79.90 €
+2026-12-29T12:20:43+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja de 6 Sobres Booster Bundle Pokémon Celebración 30 Aniversario – Español @ CardCenter 50.90 €
+2026-12-29T12:20:43+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — ETB Dominio Delta - Elite Trainer Box - POKÉMON - Español @ TodoHits 64.99 €
+2026-12-29T12:20:43+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ONE PIECE TCG: DEVIL FRUITS COLLECTION VOLUME 3 (DF-03) @ Manavortex 39.90 €
+2026-12-29T12:20:43+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ONE PIECE CARD GAME Premium Card Collection – Best Selection VOL. 3 @ Manavortex 45.00 €
+2026-12-29T12:20:43+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ONE PIECE CARD GAME Premium Card Collection – Best Selection VOL. 4 @ Manavortex 70.00 €
+2026-12-29T12:20:43+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 13, 'nouveaux': 3}, 'shopify': {'variantes_vues': 4833, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 18, 'nouveaux': 18}}
