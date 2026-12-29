@@ -1168,3 +1168,20 @@
 2026-12-28T21:35:14+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Premium Extra Booster Display (12 Sobres) PEB-01 Inglés - One Piece Card Game @ Otakuya TCG 169.99 €
 2026-12-28T21:35:14+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends TCG – Legacy Booster Display @ La Charca TCG 125.00 €
 2026-12-28T21:35:14+00:00 [INFO] Passe terminée : 21 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4838, 'alertes': 11, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre MEGA Expansion 30th Celebration @ La Bóveda Friki 8.75 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Puños Fluidos (Wimpod) @ GranCards 19.95 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Puños Fluidos @ GranCards 199.95 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Lata Mega Forces (Mega Darkrai ex) @ Mundo Distorsión 30.00 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Battle Partners @ La Bóveda Friki 3.50 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Abyss Eye @ GranCards 69.95 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres MEGA Expansion 30th Celebration @ GranCards 159.95 €
+2026-12-29T03:59:49+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Stellar Miracle @ GranCards 104.95 €
+2026-12-29T03:59:50+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Puños Fluidos @ GranCards 36.95 €
+2026-12-29T03:59:50+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Elite Trainer Box Puños Fluidos @ GranCards 69.95 €
+2026-12-29T03:59:51+00:00 [INFO] stocktcg : au-dessus du max (32 €), ignoré — Pokémon TCG 30 Aniversario Blíster Pegatinas Sorpresa @ DRIM 37.99 €
+2026-12-29T03:59:52+00:00 [INFO] ALERTE Discord envoyée [#restocks] : (PREVENTA) Pokémon - Booster Box Stellar Miracle (JPN) @ GranCards 104.95 €
+2026-12-29T03:59:52+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box OP-13 Carrying on his will - (Idioma Japonés ) @ SurCollect 159.95 €
+2026-12-29T03:59:52+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Booster Box Display (24 Sobres) Inglés EB-07 - One Piece Card Game @ AUGE.TCG 139.90 €
+2026-12-29T03:59:52+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Premium Extra Booster Display (12 Sobres) PEB-01 Inglés - One Piece Card Game @ Otakuya TCG 169.99 €
+2026-12-29T03:59:52+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends TCG – Legacy Booster Display @ La Charca TCG 125.00 €
+2026-12-29T03:59:52+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4839, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 20, 'nouveaux': 20}}
