@@ -2868,6 +2868,18 @@
       "product": "Elite Trainer Box Puños Fluidos",
       "store": "Area 151",
       "price": 90.0
+    },
+    "https://avisostcg.es/pokemon/celebracion-30-aniversario/celebracion-30-aniversario-booster-bundle/#aviso-20261230-050132-celebracion-30-aniversario-booster-bundle-canarypop-preorder-open-en": {
+      "ts": "2026-12-30T08:26:04+00:00",
+      "product": "Booster Bundle Celebración 30.º Aniversario",
+      "store": "Canarypop",
+      "price": 89.95
+    },
+    "https://avisostcg.es/pokemon/oscuridad-absoluta/oscuridad-absoluta-booster-bundle/#aviso-20261230-050038-oscuridad-absoluta-booster-bundle-hyker-card-house-preorder-open-en": {
+      "ts": "2026-12-30T08:26:04+00:00",
+      "product": "Booster Bundle Oscuridad Absoluta",
+      "store": "Hyker Card House",
+      "price": 42.95
     }
   },
   "shopify_seen": {
@@ -36104,5 +36116,5 @@
     "Pokémon",
     "Riftbound"
   ],
-  "last_run": "2026-12-30T01:24:41+00:00"
+  "last_run": "2026-12-30T08:26:06+00:00"
 }
