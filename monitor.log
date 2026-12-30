@@ -1259,3 +1259,21 @@
 2026-12-30T08:26:06+00:00 [INFO] stocktcg : au-dessus du max (180 €), ignoré — BOOSTER BOX VSTAR UNIVERSE S12A – Japonés @ TopRocket 239.90 €
 2026-12-30T08:26:06+00:00 [INFO] stocktcg : au-dessus du max (60 €), ignoré — Booster Bundle Pokémon Héroes Ascendentes y Ascended Heroes Español @ Kame House Cards 69.95 €
 2026-12-30T08:26:06+00:00 [INFO] Passe terminée : 1 alerte(s) — {'rss': {'vus': 20, 'nouveaux': 2}, 'shopify': {'variantes_vues': 0, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
+2026-12-30T16:26:49+00:00 [INFO] RSS : au-dessus du max (80 €), ignoré — Elite Trainer Box Celebración 30.º Aniversario @ Chewe Center 119.99 €
+2026-12-30T16:26:49+00:00 [INFO] RSS : au-dessus du max (100 €), ignoré — Caja colección super premium Evoluciones Prismáticas @ Chewe Center 229.99 €
+2026-12-30T16:26:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Dominio Delta @ Drim 34.99 €
+2026-12-30T16:26:51+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Super Electric Breaker @ Cardcosmos 203.26 €
+2026-12-30T16:26:51+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Megaevolución @ DarkVault 49.90 €
+2026-12-30T16:26:53+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja Dream Painting Collection 151 - Chino @ CardZone 29.95 €
+2026-12-30T16:26:53+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG: Black Crystal Blaze (csv5C) Slim Pack Booster Box – Chino Simplificado @ PokedexCards 39.95 €
+2026-12-30T16:26:53+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ETB Pitch Black (Oscuridad Absoluta) Español @ SurCollect 64.95 €
+2026-12-30T16:26:53+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Mega ex Box Heroes Ascendentes - (Idioma Español ) @ SurCollect 45.95 €
+2026-12-30T16:26:54+00:00 [INFO] ALERTE Discord envoyée [#restocks] : 30th Celebration Booster Box Chino @ Friki de Nacimiento 79.90 €
+2026-12-30T16:26:54+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — [PRE-RESERVA] One Piece TCG - OP19 Come In, World - Booster Box @ Nexaria TCG 139.90 €
+2026-12-30T16:26:54+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — [PRE-RESERVA] One Piece TCG - PEB01 The Drawing of Your Dreams - Booster Box @ Nexaria TCG 149.90 €
+2026-12-30T16:26:54+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — [PRE-RESERVA] One Piece TCG - EB06 East Blue - Booster Box @ Nexaria TCG 169.90 €
+2026-12-30T16:26:54+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Illustration Box Vol. 9 «Sanji/Pudding» – One Piece Card Game @ Manavortex 35.90 €
+2026-12-30T16:26:54+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game - Heroines Edition vol.2 - Extra Booster Box (EB05) (24 Booster) @ La Escotilla 169.99 €
+2026-12-30T16:26:54+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game Illustration Box [IB-09] @ Micelion Games 34.95 €
+2026-12-30T16:26:54+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Booster Box Riftbound Radiance - (Idioma Inglés ) @ SurCollect 129.95 €
+2026-12-30T16:26:54+00:00 [INFO] Passe terminée : 9 alerte(s) — {'rss': {'vus': 5, 'nouveaux': 5}, 'shopify': {'variantes_vues': 4857, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 17, 'nouveaux': 17}}
