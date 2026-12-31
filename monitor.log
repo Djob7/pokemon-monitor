@@ -1313,3 +1313,33 @@
 2026-12-31T10:31:49+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — [PRE-RESERVA] One Piece TCG - OP19 Come In, World - Booster Box @ Nexaria TCG 149.90 €
 2026-12-31T10:31:49+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece OP-17 The World’s Strongest Warriors — Booster Box Japonés @ Nexus Cards Spain 84.90 €
 2026-12-31T10:31:49+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 9, 'nouveaux': 1}, 'shopify': {'variantes_vues': 4851, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
+2026-12-31T18:07:17+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Tempestad Plateada @ Universe TCG 432.00 €
+2026-12-31T18:07:17+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres High Class Pack: MEGA Dream ex @ Todo Rocket Shop 109.90 €
+2026-12-31T18:07:17+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Puños Fluidos @ TCG Bardeck 31.99 €
+2026-12-31T18:07:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Greninja ex) @ Noraku 45.90 €
+2026-12-31T18:07:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Sylveon ex) @ Noraku 45.90 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio Starter Set ex Meowscarada ex @ Pokedex Cards 29.95 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 2 sobres (Gengar, Marshadow, Team Rocket's Mimikyu) @ Cardshunters 13.95 €
+2026-12-31T18:07:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Héroes Ascendentes (surtido) @ SurCollect 45.95 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Brecha Paradójica @ Chewe Center 5.99 €
+2026-12-31T18:07:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Bundle Dominio Delta @ Chewe Center 44.99 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Elite Trainer Box Dominio Delta @ Chewe Center 89.99 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección premium Celebración 30.º Aniversario @ ZIAL TCG 84.95 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Rivales Predestinados @ ZIAL TCG 214.95 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Rivales Predestinados @ ZIAL TCG 5.95 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Astros Brillantes @ Chewe Center 7.99 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Origen Perdido @ Chewe Center 7.99 €
+2026-12-31T18:07:18+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Resplandor Astral @ Chewe Center 6.99 €
+2026-12-31T18:07:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Pokémon Slim Black Bolt S-CH | Chino @ TCG Level 36.90 €
+2026-12-31T18:07:20+00:00 [INFO] ALERTE Discord envoyée [#restocks] : LUGIA V-STAR POKEMON DISPLAY SET (CHINO) @ SunnyStore 19.90 €
+2026-12-31T18:07:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon - Paquete de regalo navideño M - Colección de displays Chino - CHN @ cardcosmos 101.58 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece Card Game Starter Deck ST-32 Green Roronoa Zoro EN @ Only Chases 22.90 €
+2026-12-31T18:07:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game - Illustration Box vol.10 (IB10) @ ONITCGCARD 35.00 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game Extra Booster EB-05 Booster Box (24 Packs) @ Universe TCG 288.00 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game OP-17 The World's Strongest Warriors Booster Box (24 Packs) @ Universe TCG 350.00 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game OP-17 The World's Strongest Warriors Booster Box Case (12 Boxes) @ Universe TCG 4200.00 €
+2026-12-31T18:07:21+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game OP-17 The World's Strongest Warriors Booster Box (24 Packs) @ Universe TCG 120.00 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game Extra Booster EB-05 Case (12 Booster Boxes) @ Universe TCG 2376.00 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — Riftbound: League of Legends TCG 1st Anniversary Gift Box – Simplified Chino @ Universe TCG 190.00 €
+2026-12-31T18:07:21+00:00 [INFO] stocktcg : au-dessus du max (18 €), ignoré — Riftbound Vex Champion Deck @ Metamorfo 23.00 €
+2026-12-31T18:07:21+00:00 [INFO] Passe terminée : 10 alerte(s) — {'rss': {'vus': 18, 'nouveaux': 17}, 'shopify': {'variantes_vues': 4853, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 19, 'nouveaux': 19}}
