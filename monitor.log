@@ -1304,3 +1304,12 @@
 2026-12-31T02:56:18+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece OP-17 The World’s Strongest Warriors — Booster Box Japonés @ Nexus Cards Spain 84.90 €
 2026-12-31T02:56:18+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece ST-38 – Starter Deck Baroque Works - Inglés - ONE PIECE @ Tsuki Center 21.95 €
 2026-12-31T02:56:18+00:00 [INFO] Passe terminée : 11 alerte(s) — {'rss': {'vus': 8, 'nouveaux': 8}, 'shopify': {'variantes_vues': 4851, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
+2026-12-31T10:31:44+00:00 [INFO] RSS : au-dessus du max (70 €), ignoré — Caja colección MEGA Expansion 30th Celebration @ Cartas Mencey 449.95 €
+2026-12-31T10:31:45+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-31T10:31:49+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG: Mega Zygarde ex Premium Collection Español @ Universe TCG 55.00 €
+2026-12-31T10:31:49+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Puños Fluidos Booster Box 18 sobres Español @ BimbaCards 80.90 €
+2026-12-31T10:31:49+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Gem Pack Vol. 8 Booster Box Chino @ BimbaCards 45.90 €
+2026-12-31T10:31:49+00:00 [INFO] stocktcg : au-dessus du max (300 €), ignoré — PKM - 30th Ultra Premium Collection - Variant A (Day) - Pikachu / Espeon (E @ Minas de Moria 350.00 €
+2026-12-31T10:31:49+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — [PRE-RESERVA] One Piece TCG - OP19 Come In, World - Booster Box @ Nexaria TCG 149.90 €
+2026-12-31T10:31:49+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece OP-17 The World’s Strongest Warriors — Booster Box Japonés @ Nexus Cards Spain 84.90 €
+2026-12-31T10:31:49+00:00 [INFO] Passe terminée : 4 alerte(s) — {'rss': {'vus': 9, 'nouveaux': 1}, 'shopify': {'variantes_vues': 4851, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
