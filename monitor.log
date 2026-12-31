@@ -1286,3 +1286,21 @@
 2026-12-30T22:23:23+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece ST-38 – Starter Deck Baroque Works - Inglés - ONE PIECE @ Tsuki Center 21.95 €
 2026-12-30T22:23:23+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — Booster Box Display OP-18 (24 Sobres) Inglés - One Piece TCG (sellada) @ The Dragon Chamber Games 140.00 €
 2026-12-30T22:23:23+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 4, 'nouveaux': 0}, 'shopify': {'variantes_vues': 4850, 'alertes': 1, 'boutiques': 15}, 'stocktcg': {'vus': 12, 'nouveaux': 12}}
+2026-12-31T02:56:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Greninja ex) @ Estalia Córdoba 39.99 €
+2026-12-31T02:56:14+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección premium Celebración 30.º Aniversario @ Estalia Córdoba 64.99 €
+2026-12-31T02:56:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Sylveon ex) @ Estalia Córdoba 39.99 €
+2026-12-31T02:56:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección figura Celebración 30.º Aniversario (Mew) @ Estalia Córdoba 49.99 €
+2026-12-31T02:56:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Carpeta) @ Estalia Córdoba 54.99 €
+2026-12-31T02:56:15+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección tech sticker Celebración 30.º Aniversario (surtido) @ Estalia Córdoba 29.99 €
+2026-12-31T02:56:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio Celebración 30.º Aniversario (Espeon ex) @ ElBazarTCG 29.99 €
+2026-12-31T02:56:15+00:00 [INFO] RSS : produit hors seuils, ignoré — Mazo de inicio Celebración 30.º Aniversario (Umbreon ex) @ ElBazarTCG 29.99 €
+2026-12-31T02:56:16+00:00 [WARN] stocktcg.es [Riftbound] : section 'Últimos restocks' introuvable
+2026-12-31T02:56:17+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Mega Brave | Japonés @ TCG Level 74.90 €
+2026-12-31T02:56:17+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Topps Value Box Marvel Studios Chrome (8 Sobres) @ Pokemillon 44.90 €
+2026-12-31T02:56:17+00:00 [INFO] stocktcg : au-dessus du max (300 €), ignoré — PKM - 30th Ultra Premium Collection - Variant A (Day) - Pikachu / Espeon (E @ Minas de Moria 350.00 €
+2026-12-31T02:56:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Shiny Treasure EX Booster Box @ La Bóveda Friki 168.90 €
+2026-12-31T02:56:18+00:00 [INFO] ALERTE Discord envoyée [#restocks] : ETB Oscuridad Absoluta - Élite Pitch Black Español @ Pokemillon 89.90 €
+2026-12-31T02:56:18+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — [PRE-RESERVA] One Piece TCG - OP19 Come In, World - Booster Box @ Nexaria TCG 149.90 €
+2026-12-31T02:56:18+00:00 [INFO] ALERTE Discord envoyée [#alertes-or] : One Piece OP-17 The World’s Strongest Warriors — Booster Box Japonés @ Nexus Cards Spain 84.90 €
+2026-12-31T02:56:18+00:00 [INFO] stocktcg : au-dessus du max (15 €), ignoré — One Piece ST-38 – Starter Deck Baroque Works - Inglés - ONE PIECE @ Tsuki Center 21.95 €
+2026-12-31T02:56:18+00:00 [INFO] Passe terminée : 11 alerte(s) — {'rss': {'vus': 8, 'nouveaux': 8}, 'shopify': {'variantes_vues': 4851, 'alertes': 2, 'boutiques': 15}, 'stocktcg': {'vus': 14, 'nouveaux': 14}}
