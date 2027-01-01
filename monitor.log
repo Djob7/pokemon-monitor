@@ -1371,3 +1371,20 @@
 2027-01-01T04:03:19+00:00 [INFO] ALERTE Discord envoyée [#restocks] : One Piece Card Game - Illustration Box vol.10 (IB10) @ ONITCGCARD 35.00 €
 2027-01-01T04:03:19+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — One Piece Card Game Extra Booster EB-05 Booster Box (24 Packs) @ Universe TCG 288.00 €
 2027-01-01T04:03:19+00:00 [INFO] Passe terminée : 6 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 4}, 'shopify': {'variantes_vues': 4853, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 18, 'nouveaux': 18}}
+2027-01-01T12:42:29+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Caja colección Celebración 30.º Aniversario (Carpeta) @ ElBazarTCG 59.99 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Origen Perdido @ SurCollect 21.95 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Blíster 3 sobres Puños Fluidos (Wimpod) @ TCG Bardeck 18.50 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Puños Fluidos @ TCG Bardeck 184.95 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Mini lata Lumiose City (surtido) @ UNSOBREMAS 19.95 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Crafter's Meowth ex (Meowth ex) @ Universe TCG 29.90 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (surtido) @ Todo Rocket Shop 74.90 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Mini lata Celebración 30.º Aniversario (surtido) @ Todo Rocket Shop 19.90 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Caja de sobres Inferno X @ Todo Rocket Shop 144.90 €
+2027-01-01T12:42:29+00:00 [INFO] RSS : produit hors seuils, ignoré — Sobre Aura Seeker @ La Casa de Kartus 3.95 €
+2027-01-01T12:42:31+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Booster Box Jumbo Black Bolt (CH) @ ElBazarTCG 59.99 €
+2027-01-01T12:42:31+00:00 [INFO] ALERTE Discord envoyée [#restocks] : Pokémon TCG – Storm Emerald – Booster Box Japonés @ Mundo Distorsión 65.00 €
+2027-01-01T12:42:31+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP - One Piece Card Game - Booster Display OP-10 (24 Packs) - EN @ Minas de Moria 195.00 €
+2027-01-01T12:42:31+00:00 [INFO] stocktcg : au-dessus du max (130 €), ignoré — OP - Case de OP - One Piece Card Game OP-14 Booster Display (24 Packs) - EN @ Minas de Moria 2500.00 €
+2027-01-01T12:42:31+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — ONE PIECE TCG: Devil Fruits Collection Vol. 1 DF-01 - Inglés @ CanaryPop 169.95 €
+2027-01-01T12:42:31+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends – Origins – Booster Box @ Magic Barcelona 179.99 €
+2027-01-01T12:42:31+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4857, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 16, 'nouveaux': 16}}
