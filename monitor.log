@@ -1388,3 +1388,8 @@
 2027-01-01T12:42:31+00:00 [INFO] stocktcg : au-dessus du max (70 €), ignoré — ONE PIECE TCG: Devil Fruits Collection Vol. 1 DF-01 - Inglés @ CanaryPop 169.95 €
 2027-01-01T12:42:31+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: League of Legends – Origins – Booster Box @ Magic Barcelona 179.99 €
 2027-01-01T12:42:31+00:00 [INFO] Passe terminée : 3 alerte(s) — {'rss': {'vus': 16, 'nouveaux': 10}, 'shopify': {'variantes_vues': 4857, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 16, 'nouveaux': 16}}
+2027-01-01T20:33:56+00:00 [INFO] RSS : au-dessus du max (50 €), ignoré — Caja de sobres Storm Emeralda @ Poke Poke Cards 85.99 €
+2027-01-01T20:33:56+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mew) @ Compis TCG 64.99 €
+2027-01-01T20:33:56+00:00 [INFO] RSS : au-dessus du max (60 €), ignoré — Caja colección figura Celebración 30.º Aniversario (Mewtwo) @ Compis TCG 64.99 €
+2027-01-01T20:33:58+00:00 [INFO] stocktcg : au-dessus du max (120 €), ignoré — Riftbound: Unleashed display caja booster oficial @ Micelion Games 144.95 €
+2027-01-01T20:33:58+00:00 [INFO] Passe terminée : 0 alerte(s) — {'rss': {'vus': 17, 'nouveaux': 3}, 'shopify': {'variantes_vues': 4857, 'alertes': 0, 'boutiques': 15}, 'stocktcg': {'vus': 13, 'nouveaux': 13}}
